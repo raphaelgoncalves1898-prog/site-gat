@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Gerar link de documentos — GAT</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #121212; color: #F5F5F7; font-family: 'Inter', -apple-system, sans-serif; font-size: 17px; line-height: 1.5; }
+  main { max-width: 680px; margin: 0 auto; padding: 36px 22px 60px; }
+  h1 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 32px; margin-bottom: 8px; }
+  p.sub { color: #9A9AA0; margin-bottom: 26px; }
+  .card { background: #1E1E1E; border-radius: 20px; padding: 20px 22px; margin-bottom: 18px; }
+  label.t { display: block; font-weight: 600; margin-bottom: 8px; }
+  input[type=text], input[type=tel], select { width: 100%; background: #121212; color: #F5F5F7; border: 1px solid #333; border-radius: 12px; padding: 12px 14px; font: inherit; }
+  .grade { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+  @media (max-width: 520px) { .grade { grid-template-columns: 1fr; } }
+  .grade label { display: flex; gap: 10px; align-items: center; cursor: pointer; padding: 6px 0; }
+  .grade input { width: 20px; height: 20px; accent-color: #2E8B57; }
+  .extra { display: flex; gap: 8px; margin-top: 12px; }
+  .extra select { width: 150px; flex: 0 0 auto; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .chip { background: #2A2A2A; border-radius: 999px; padding: 6px 12px; font-size: 15px; display: inline-flex; gap: 8px; align-items: center; }
+  .chip button { background: none; border: 0; color: #9A9AA0; cursor: pointer; font-size: 16px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 999px; padding: 12px 22px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .verde { background: #2E8B57; color: #fff; }
+  .cinza { background: #2A2A2A; color: #F5F5F7; }
+  #saida { word-break: break-all; background: #121212; border-radius: 12px; padding: 12px 14px; color: #C0C0C5; font-size: 15px; margin: 10px 0 14px; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 10px; }
+  .msg { color: #C0C0C5; white-space: pre-wrap; font-size: 15px; background: #121212; border-radius: 12px; padding: 12px 14px; margin-top: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Link para o cliente enviar documentos</h1>
+  <p class="sub">Marque o que o cliente precisa fotografar. A página guia o cliente por voz, um documento de cada vez, e no fim ele envia um PDF único pelo WhatsApp.</p>
+
+  <div class="card">
+    <label class="t" for="nome">Primeiro nome do cliente (aparece na saudação)</label>
+    <input type="text" id="nome" maxlength="40" placeholder="Ex.: Dona Maria" />
+  </div>
+
+  <div class="card">
+    <label class="t">Documentos, na ordem em que serão pedidos</label>
+    <div class="grade" id="grade"></div>
+    <div class="extra">
+      <input type="text" id="extraNome" maxlength="60" placeholder="Outro documento (ex.: Carta do INSS)" />
+      <select id="extraForma"><option value="folha">Folha</option><option value="cartao">Cartão</option></select>
+      <button class="btn cinza" id="extraAdd">Incluir</button>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <div class="card">
+    <label class="t" for="fone">WhatsApp do cliente (opcional, para abrir a conversa já com a mensagem)</label>
+    <input type="tel" id="fone" placeholder="Ex.: 92 99999-9999" />
+  </div>
+
+  <div class="card">
+    <label class="t">Link gerado</label>
+    <div id="saida"></div>
+    <div class="acoes">
+      <button class="btn verde" id="copiar">Copiar link</button>
+      <a class="btn cinza" id="whats" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+      <a class="btn cinza" id="testar" target="_blank" rel="noopener">Testar</a>
+    </div>
+    <div class="msg" id="mensagem"></div>
+  </div>
+</main>
+<script>
+(() => {
+  const OPCOES = [
+    ['rg-frente', 'RG — frente'], ['rg-verso', 'RG — verso'], ['cnh', 'CNH'], ['cpf', 'CPF'],
+    ['comprovante', 'Comprovante de residência'], ['contracheque', 'Contracheque'], ['extrato', 'Extrato banco/INSS'],
+    ['laudo', 'Laudo médico'], ['certidao', 'Certidão'], ['ctps', 'Carteira de trabalho'], ['contrato', 'Contrato'], ['selfie', 'Selfie segurando a identidade'],
+  ];
+  const $ = id => document.getElementById(id);
+  const marcados = [], extras = [];
+  OPCOES.forEach(([cod, rot]) => {
+    const l = document.createElement('label'), c = document.createElement('input');
+    c.type = 'checkbox'; c.value = cod;
+    c.onchange = () => { const i = marcados.indexOf(cod); if (c.checked && i < 0) marcados.push(cod); if (!c.checked && i >= 0) marcados.splice(i, 1); gerar(); };
+    l.append(c, document.createTextNode(rot)); $('grade').append(l);
+  });
+  $('extraAdd').onclick = () => {
+    const n = $('extraNome').value.replace(/[,:]/g, ' ').trim();
+    if (!n) return;
+    extras.push(`${$('extraForma').value}:${n}`); $('extraNome').value = ''; desenharChips(); gerar();
+  };
+  function desenharChips() {
+    $('chips').textContent = '';
+    extras.forEach((e, i) => {
+      const s = document.createElement('span'); s.className = 'chip'; s.textContent = e.split(':')[1];
+      const b = document.createElement('button'); b.textContent = '✕'; b.onclick = () => { extras.splice(i, 1); desenharChips(); gerar(); };
+      s.append(b); $('chips').append(s);
+    });
+  }
+  function gerar() {
+    const base = location.origin + '/documentos/';
+    const p = new URLSearchParams();
+    const nome = $('nome').value.trim(); if (nome) p.set('nome', nome);
+    const docs = [...marcados, ...extras]; if (docs.length) p.set('docs', docs.join(','));
+    const url = base + (p.toString() ? '?' + p.toString().replace(/%2C/g, ',').replace(/%3A/g, ':') : '');
+    $('saida').textContent = url;
+    $('testar').href = url;
+    const saud = nome ? `Olá, ${nome}!` : 'Olá!';
+    const msg = `${saud} Para enviar os documentos, abra este link no celular:\n\n${url}\n\nA página vai falar com você e mostrar como tirar cada foto. No final, é só tocar em "Enviar" e escolher o WhatsApp.`;
+    $('mensagem').textContent = msg;
+    const fone = $('fone').value.replace(/\D/g, '');
+    const destino = fone ? (fone.length <= 11 ? '55' + fone : fone) : '';
+    $('whats').href = `https://wa.me/${destino}?text=${encodeURIComponent(msg)}`;
+  }
+  $('nome').oninput = gerar; $('fone').oninput = gerar;
+  $('copiar').onclick = async () => {
+    try { await navigator.clipboard.writeText($('saida').textContent); $('copiar').textContent = 'Copiado ✔'; setTimeout(() => $('copiar').textContent = 'Copiar link', 1800); } catch (e) {}
+  };
+  gerar();
+})();
+</script>
+</body>
+</html>
