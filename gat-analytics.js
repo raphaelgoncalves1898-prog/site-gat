@@ -38,7 +38,7 @@
   }
 
   var CSS =
-    '.gat-cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:200;max-width:520px;margin:0 0 0 auto;' +
+    '.gat-cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:200;max-width:' + (location.pathname === '/' ? '520px;margin:0 0 0 auto' : '400px;margin:0') + ';' + // não cobrir o botão de contato
     'background:#fff;border:1px solid #252942;padding:16px 18px;font-family:"Public Sans",-apple-system,sans-serif;' +
     'color:#3d4360;font-size:14px;line-height:1.5}' +
     '.gat-cookie p{margin:0 0 12px}' +
