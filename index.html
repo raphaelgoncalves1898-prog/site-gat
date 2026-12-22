@@ -25,7 +25,9 @@
 <link rel="stylesheet" href="/gat.css"/>
 <style>
 .hero{min-height:560px}
-@media(max-width:899px){.hero{min-height:0;justify-content:flex-start!important;padding-bottom:380px!important}}
+/* sem WebGL2: imagem parada dos livros */
+#cena-inicio.parada{background:url(/livros.webp) right 0 center/58% auto no-repeat}
+@media(max-width:899px){#cena-inicio.parada{background:url(/livros.webp) center bottom 24px/min(100%,420px) auto no-repeat}.hero{min-height:0;justify-content:flex-start!important;padding-bottom:380px!important}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LegalService", "name": "GAT, Gonçalves Advocacia Tributária", "alternateName": "GAT Advocacia Tributária", "image": "https://gat.adv.br/gat-horizontal.png", "logo": "https://gat.adv.br/gat-classico.png", "url": "https://gat.adv.br/", "telephone": "+5592981267195", "email": "raphael@gat.adv.br", "priceRange": "$$", "sameAs": ["https://www.tiktok.com/@gat.advocacia"], "areaServed": "BR", "address": {"@type": "PostalAddress", "addressLocality": "Manaus", "addressRegion": "AM", "addressCountry": "BR"}, "founder": {"@type": "Person", "name": "Raphael da Silva Gonçalves", "jobTitle": "Advogado", "identifier": "OAB/AM 18.561"}, "knowsAbout": ["Direito Tributário", "Dívida ativa da União", "Transação tributária", "Execução fiscal", "Cadin", "Certidão de regularidade fiscal", "Autuações fiscais", "Recuperação de tributos", "Reforma tributária", "Zona Franca de Manaus"]}</script>
 </head>

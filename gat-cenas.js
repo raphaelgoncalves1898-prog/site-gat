@@ -41,7 +41,7 @@ void main(){
   c*=mix(.84,1.,smoothstep(0.,.5,L.y*K.z));
   o=vec4(c*A,A);
 }`);
-    if(!o)return;const g=o.g;
+    if(!o){cv.classList.add('parada');return;}const g=o.g;
     const F=[[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]],v=[],ix=[];
     F.forEach((n,k)=>{const u=n[0]?[0,1,0]:[1,0,0],w=n[2]?[0,1,0]:[0,0,1];
       [[0,0],[1,0],[0,1],[1,1]].forEach(([i,j])=>{for(let c=0;c<3;c++)v.push(n[c]?(n[c]+1)/2:u[c]*i+w[c]*j);v.push(...n);});const b=k*4;ix.push(b,b+1,b+2,b+2,b+1,b+3);});
