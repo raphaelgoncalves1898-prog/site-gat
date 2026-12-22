@@ -5,7 +5,7 @@ Site estático publicado no Netlify em https://gat.adv.br.
 ## Estrutura
 
 - `index.html`: home. Os links de publicações são escritos à mão, por assunto; ao publicar artigo novo, incluir ali se couber.
-- `gat.css`: identidade visual comum a todas as páginas geradas.
+- `gat.css`: identidade visual comum a todas as páginas geradas. As faixas azuis (`.capa`, `.dagua`) levam as letras do logo como marca d'água.
 - `gat-cenas.js`: cenas 3D em WebGL2 (fileira de livros na home, livro pequeno na lateral dos artigos). Sem WebGL2, a home mostra `livros.webp`.
 - `articles/*.md` — artigos em markdown com frontmatter (`title`, `excerpt`, `tag`, `date`, opcionais `cover`, `faq`, `resumo`, `chamada`, `whatsapp`, `related` e `fontes`).
 - `services/*.md` — páginas de serviço (frontmatter: `title`, `seo_title`, `description`, `tag`, `lead`, `whatsapp`, `related`, `faq`). O número no início do arquivo define a ordem e não entra no endereço; saem em `/servicos/<slug>.html` e são linkadas nos cartões de Áreas da home.

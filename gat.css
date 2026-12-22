@@ -75,3 +75,10 @@ summary{cursor:pointer;padding:14px 0;font-weight:500}details p{margin:0 0 18px;
 .menu a{display:block;padding:13px 0;border-bottom:1px solid #d5d8e0;text-decoration:none;color:#565c73}
 .menu a[aria-current]{color:#252942;font-weight:600}.menu a:hover{color:#4a5285}
 @media(min-width:900px){.menu{position:sticky;top:32px}}
+/* marca d'água: letras do logo, grandes e cortadas, quase no tom do fundo */
+.capa,.dagua{position:relative;overflow:hidden}
+.capa>.wrap,.dagua>div{position:relative;z-index:1}
+.capa::before,.dagua::before,.capa::after,.dagua::after{position:absolute;pointer-events:none;color:#20243c;font-family:'EB Garamond',Georgia,serif;font-weight:600;line-height:1;white-space:nowrap}
+.capa::before,.dagua::before{content:"GA";content:"GA" / "";right:9vw;top:50%;transform:translateY(-52%);font-size:clamp(330px,47vw,760px);letter-spacing:-.045em}
+.capa::after,.dagua::after{content:"T";content:"T" / "";right:-1vw;top:50%;transform:translateY(-88%);font-size:clamp(160px,22vw,350px)}
+@media(max-width:899px){.capa::before,.dagua::before{right:-6vw}.capa::after,.dagua::after{display:none}}
