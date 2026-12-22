@@ -1,27 +1,30 @@
 ---
 title: "Amazônia e sustentabilidade"
 seo_title: "Amazônia e sustentabilidade | GAT"
-description: "A relação entre tributação, atividade econômica e meio ambiente na atuação da GAT, escritório de advocacia tributária com sede em Manaus."
+description: "Manaus, a floresta e a Zona Franca vistas por um escritório de advocacia tributária com sede na Amazônia."
 lead: "Um escritório com sede na Amazônia não trata o meio ambiente como assunto distante."
+cena: teatro
 ---
 
-Desde a reforma tributária, a Constituição inclui a defesa do meio ambiente entre os princípios do sistema tributário. O tributo deixou de ser apenas fonte de arrecadação e passou a influir, de forma declarada, no modo como se produz e se consome.
+O Teatro Amazonas foi inaugurado em 31 de dezembro de 1896, com dinheiro da borracha e uma cúpula de 36 mil peças de cerâmica trazidas da Alsácia. A borracha perdeu o preço, e o teatro ficou. Em 2026, a Unesco o reconheceu como Patrimônio Mundial, ao lado do Theatro da Paz, de Belém.
 
-Para as empresas, isso tem consequência prática. A regularidade ambiental e a fiscal se cruzam em licenças, incentivos, financiamentos e contratos.
+## A indústria e a floresta
 
-## Na orientação aos clientes
+Manaus voltou a crescer com a Zona Franca, criada em 1967. De janeiro a outubro de 2026, o Polo Industrial faturou R$ 211,14 bilhões, com mais de 130 mil empregos diretos. O Amazonas mantém preservada mais de 90% da sua cobertura vegetal.
 
-O escritório considera a dimensão ambiental ao examinar questões tributárias, entre elas:
+Indústria e floresta dividem o mesmo território, e o que as aproxima é uma regra tributária. Por isso, a segurança jurídica dos incentivos da região interessa também a quem pensa na sua conservação.
 
-- os efeitos do Imposto Seletivo sobre bens e serviços prejudiciais à saúde ou ao meio ambiente;
-- os incentivos fiscais ligados à inovação, à eficiência produtiva e à atividade industrial na Amazônia;
-- a regularidade exigida para obter e manter benefícios fiscais, crédito e contratos públicos;
-- as taxas e multas cobradas por órgãos ambientais.
+## O tributo e o meio ambiente
+
+Desde a reforma tributária, a Constituição inclui a defesa do meio ambiente entre os princípios do sistema tributário. O tributo passou a influir, de forma declarada, no modo como se produz e se consome.
 
 ## Na rotina do escritório
 
-O trabalho é conduzido por meio digital. Processos, documentos e reuniões tramitam em formato eletrônico sempre que possível, o que reduz o uso de papel e os deslocamentos.
+Processos e documentos tramitam em formato eletrônico sempre que possível, o que reduz o uso de papel.
 
-## Desenvolvimento e conservação
+## Fontes
 
-A Zona Franca de Manaus reúne indústria, emprego e floresta em um mesmo território. O escritório defende a segurança jurídica desse modelo como condição para que o investimento permaneça na região de forma regular e duradoura.
+- [Agência Brasil: Unesco reconhece os Teatros da Amazônia](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-07/unesco-reconhece-teatros-da-amazonia-como-patrimonio-mundial-cultural)
+- [Suframa: diferencial ambiental da Zona Franca de Manaus](https://www.gov.br/suframa/pt-br/assuntos/invest-pt/zfm/diferencial)
+- [Indicadores do Polo Industrial de Manaus até outubro de 2026, com dados da Suframa](https://18horas.com.br/noticias/pim-alcanca-novo-recorde-de-empregos-e-registra-r-21114-bilhoes-em-faturamento-ate-outubro-aponta-suframa/)
+- Constituição Federal, art. 145, § 3º

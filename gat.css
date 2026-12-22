@@ -82,3 +82,22 @@ summary{cursor:pointer;padding:14px 0;font-weight:500}details p{margin:0 0 18px;
 .capa::before,.dagua::before{content:"GA";content:"GA" / "";right:9vw;top:50%;transform:translateY(-52%);font-size:clamp(330px,47vw,760px);letter-spacing:-.045em}
 .capa::after,.dagua::after{content:"T";content:"T" / "";right:-1vw;top:50%;transform:translateY(-88%);font-size:clamp(160px,22vw,350px)}
 @media(max-width:899px){.capa::before,.dagua::before{right:-6vw}.capa::after,.dagua::after{display:none}}
+/* inscrição no informativo */
+.faixa{background:#f3f4f7;font-family:'EB Garamond',Georgia,serif;font-size:20px;line-height:1.5}
+.faixa .wrap{padding-top:clamp(40px,5vw,68px);padding-bottom:clamp(40px,5vw,68px);display:flex;flex-wrap:wrap;gap:24px 96px}
+.faixa .wrap>*{flex:1 1 380px;min-width:0}
+.faixa h2{margin:0;font-weight:400;font-size:clamp(28px,2.7vw,38px);line-height:1.15}
+.faixa p{margin:10px 0 0;max-width:42ch;color:#333956}
+.news{font-family:'Public Sans',sans-serif;font-size:15px}
+.news .linha{display:flex;gap:0;margin-top:8px}
+.news input[type=email]{flex:1 1 auto;min-width:0;height:54px;box-sizing:border-box;border:1px solid #8d93ad;border-radius:0;background:#fff;color:#252942;padding:0 14px;font:inherit;font-size:16px}
+.news .bt{flex:none;cursor:pointer;border-radius:0}
+.news p{max-width:none;font-size:14px}.news [role=status]{font-size:15px;min-height:1.5em}
+.gotcha{position:absolute;left:-9999px}
+/* Teatro Amazonas em 3D */
+.com-cena::before,.com-cena::after{display:none}
+.com-cena canvas{position:absolute;right:0;top:0;width:62%;height:100%;display:block}
+.com-cena .wrap{min-height:clamp(300px,30vw,440px);display:flex;flex-direction:column;justify-content:center;pointer-events:none}
+.com-cena h1{max-width:12ch!important}.com-cena .lead{max-width:32ch}
+#cena-teatro.parada{background:url(/teatro.webp) center/contain no-repeat}
+@media(max-width:899px){.com-cena canvas{position:relative;width:100%;height:min(88vw,460px);order:2}.com-cena{display:flex;flex-direction:column}.com-cena .wrap{min-height:0;width:100%;box-sizing:border-box;padding-bottom:0}}

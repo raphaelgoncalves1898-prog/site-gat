@@ -10,10 +10,16 @@ Site estático publicado no Netlify em https://gat.adv.br.
 - `articles/*.md` — artigos em markdown com frontmatter (`title`, `excerpt`, `tag`, `date`, opcionais `cover`, `faq`, `resumo`, `chamada`, `whatsapp`, `related` e `fontes`).
 - `services/*.md` — páginas de serviço (frontmatter: `title`, `seo_title`, `description`, `tag`, `lead`, `whatsapp`, `related`, `faq`). O número no início do arquivo define a ordem e não entra no endereço; saem em `/servicos/<slug>.html` e são linkadas nos cartões de Áreas da home.
 - `institucional/*.md`: páginas do escritório (saem em `/escritorio/`). Tom institucional, em nome do escritório. Não citar outras pessoas nem inventar equipe, setores, números ou casos.
+- `paginas/contadores.md`: página `/contadores/`, que lista sozinha os artigos com tag "Contadores". Tom de parceria; sem comissão por indicação.
+- `gat-news.js`: inscrição no informativo semanal (Formspree, assunto "Inscrição no informativo semanal").
 - `build.js` — gera `/artigos/*.html` (páginas), `/artigos/index.html` (listagem), `articles/index.json` (a home lê para listar), `sitemap.xml` e `robots.txt`. Roda no deploy do Netlify (`npm install && npm run build`).
 - `servicos/`, `artigos/`, `articles/index.json`, `sitemap.xml`, `robots.txt` são **artefatos de build** — gitignorados, nunca commitá-los.
 
 ## Regras de design
+
+- *Pro bono* sempre em itálico (`latim()` no `build.js` cuida das páginas geradas).
+- Área penal: só crimes tributários e econômicos, sem defesa criminal em geral.
+- `cena: teatro` no frontmatter institucional liga o Teatro Amazonas em 3D; sem WebGL2 aparece `teatro.webp`.
 
 - Cores e fontes fixas, não mudar: azul `#252942`, `#191c30`, `#4a5285`; fundos `#ffffff`, `#f3f4f7`, `#d9dde7`; EB Garamond no texto e nos títulos, Public Sans em botões, menus e rótulos. Cantos retos.
 - O HTML comum das páginas geradas vive na função `shell` do `build.js`; `index.html`, `404.html` e `privacidade.html` repetem o mesmo cabeçalho.

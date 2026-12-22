@@ -1,30 +1,21 @@
 ---
 title: "O escritório"
 seo_title: "O escritório | GAT, Gonçalves Advocacia Tributária"
-description: "A GAT é um escritório de advocacia tributária com sede em Manaus e atuação em todo o Brasil, no contencioso administrativo e judicial e na consultoria."
+description: "A GAT é um escritório de advocacia tributária com sede em Manaus e atuação em todo o Brasil, no contencioso administrativo e judicial, na consultoria e na defesa penal tributária."
 lead: "Advocacia dedicada ao Direito Tributário, com sede em Manaus e atuação em todo o país."
 ---
 
-A GAT, Gonçalves Advocacia Tributária, atua na defesa de contribuintes e na consultoria tributária, para empresas e pessoas físicas. O trabalho abrange a esfera administrativa e a judicial, nos tributos federais, estaduais e municipais.
+A GAT, Gonçalves Advocacia Tributária, atua na defesa de contribuintes e na consultoria tributária, para empresas e pessoas físicas. O trabalho abrange a esfera administrativa e a judicial, nos tributos federais, estaduais e municipais, e a defesa em crimes tributários e econômicos.
 
-A sede em Manaus dá ao escritório contato permanente com a legislação da Zona Franca, um dos regimes tributários mais particulares do país. O processo eletrônico e as reuniões por vídeo permitem conduzir casos em qualquer estado.
+A sede em Manaus dá ao escritório contato permanente com a legislação da Zona Franca, um dos regimes tributários mais particulares do país.
 
-## Princípios de atuação
+## O cliente e o processo
 
-**Especialização.** O Direito Tributário é o centro do trabalho, e não uma entre muitas áreas.
-
-**Rigor técnico.** Nenhuma tese é proposta antes da leitura dos documentos e da verificação da lei e da jurisprudência em vigor.
-
-**Clareza.** O cliente conhece os riscos de cada caminho antes de decidir. A linguagem é a que ele entende.
-
-**Independência.** A orientação considera o interesse do cliente, inclusive quando a melhor resposta é não litigar.
+Quem procura um tributarista quase sempre chega com um documento na mão e um prazo correndo. O escritório ouve o cliente, explica em linguagem clara o que está em jogo e apresenta os caminhos possíveis, com os riscos de cada um. Cada processo é conduzido com estudo próprio, e o cliente é informado das decisões e dos prazos que importam, até o encerramento do caso.
 
 ## Método de trabalho
 
-1. **Exame.** Leitura do auto, da certidão de dívida, das declarações e do histórico fiscal.
-2. **Diagnóstico.** Identificação do problema, dos prazos e dos riscos.
-3. **Estratégia.** Escolha da via administrativa, judicial ou negocial, com os fundamentos expostos ao cliente.
-4. **Condução.** Acompanhamento do caso até a decisão final, com informação sobre cada etapa relevante.
+O método é o mesmo na consulta, na negociação e no processo: compreender a situação do cliente, estudar a lei e a jurisprudência, definir com ele a estratégia e acompanhar a sua execução. A forma varia. Uma empresa pode precisar de um parecer antes de fechar um contrato. Uma família, de orientação sobre o patrimônio. Um contribuinte autuado, de defesa imediata.
 
 ## Ética, sigilo e proteção de dados
 

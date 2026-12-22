@@ -36,12 +36,22 @@ const AUTOR = {
   '@type': 'Person', name: 'Raphael da Silva Gonçalves', jobTitle: 'Advogado',
   identifier: 'OAB/AM 18.561', url: `${SITE_URL}/`,
 };
+// expressão latina sempre em itálico
+const latim = h => String(h || '').replace(/pro bono/gi, m => `<i lang="la">${m}</i>`);
 // "<" escapado para que nenhum texto feche a tag <script>
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>\n`;
 const faqLd = faq => (Array.isArray(faq) && faq.length) ? ld({
   '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 }) : '';
+
+// inscrição no informativo, acima do rodapé (a home repete este trecho)
+const NEWS = `<section class="faixa" aria-label="Informativo"><div class="wrap">
+<div><h2>Informativo semanal</h2><p>Mudanças na lei, decisões dos tribunais e artigos do escritório, por e-mail.</p></div>
+<form class="news"><input type="hidden" name="_subject" value="Inscrição no informativo semanal"/><input type="hidden" name="origem" value="informativo semanal"/><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="gotcha"/>
+<label for="news-email">E-mail</label><div class="linha"><input id="news-email" name="email" type="email" required autocomplete="email"/><button type="submit" class="bt">Assinar</button></div>
+<p class="nota">O e-mail será usado apenas para o envio do informativo. O cancelamento pode ser pedido a qualquer momento. <a href="/privacidade.html">Privacidade</a></p><p role="status"></p></form>
+</div></section>`;
 
 function shell({ title, description, url, type = 'website', image, head = '', main, scripts = '', noindex }) {
   const img = image || `${SITE_URL}/gat-horizontal.png`;
@@ -73,16 +83,18 @@ ${head}</head>
 <body>
 <header class="topo"><div class="wrap">
 <a class="marca" href="/" aria-label="${NOME}"><span class="q"><span>GA<small>T</small></span></span><span class="n"><b>GONÇALVES</b><i>Advocacia Tributária</i></span></a>
-<nav aria-label="Principal"><a href="/escritorio/">Escritório</a><a href="/#atuacao">Atuação</a><a href="/artigos/">Publicações</a><a href="/#contato">Contato</a></nav>
+<nav aria-label="Principal"><a href="/escritorio/">Escritório</a><a href="/#atuacao">Atuação</a><a href="/contadores/">Contadores</a><a href="/artigos/">Publicações</a><a href="/#contato">Contato</a></nav>
 </div></header>
 <main>
 ${main}
 </main>
+${NEWS}
 <footer class="pe"><div class="wrap">
 <span>© ${new Date().getFullYear()} ${NOME}</span>
 <span>Conteúdo informativo, nos termos do Provimento nº 205/2021 da OAB. Não constitui consulta sobre caso concreto nem promessa de resultado.</span>
-<nav aria-label="Rodapé"><a href="/escritorio/">Escritório</a><a href="/escritorio/sustentabilidade.html">Sustentabilidade</a><a href="/escritorio/pro-bono.html">Pro bono</a><a href="/privacidade.html">Privacidade</a><a href="#" data-cookie-prefs>Cookies</a></nav>
+<nav aria-label="Rodapé"><a href="/escritorio/">Escritório</a><a href="/escritorio/sustentabilidade.html">Sustentabilidade</a><a href="/escritorio/pro-bono.html"><i lang="la">Pro bono</i></a><a href="/privacidade.html">Privacidade</a><a href="#" data-cookie-prefs>Cookies</a></nav>
 </div></footer>
+<script src="/gat-news.js" defer></script>
 ${scripts}</body>
 </html>
 `;
@@ -205,14 +217,15 @@ if (fs.existsSync(SVC_SRC)) {
 <p class="cat">${esc(data.tag)}</p>
 ${h1(data.title || '')}
 <p class="lead">${esc(data.lead)}</p>
-<a class="bt claro" href="${wa}" target="_blank" rel="noopener noreferrer">Falar com o advogado</a>
+${data.resumo ? '' : `<a class="bt claro" href="${wa}" target="_blank" rel="noopener noreferrer">Falar com o advogado</a>`}
 </div></div>
 <div class="wrap corpo">
 ${lateral('')}
 <div class="texto" id="texto">
+${data.resumo ? `<div class="resumo"><h2>Em resumo</h2><p>${esc(data.resumo)}</p><a class="bt" href="${wa}" target="_blank" rel="noopener noreferrer">Falar com o advogado</a></div>` : ''}
 <div class="md">${wrapTables(marked.parse(content || ''))}</div>
 ${faq.length ? `<h2 class="sub">Perguntas frequentes</h2>\n${faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('\n')}` : ''}
-<div class="azul"><p>A sua situação envolve este assunto?</p><a class="bt claro" href="${wa}" target="_blank" rel="noopener noreferrer">Falar com o advogado</a></div>
+<div class="azul"><p>${esc(data.chamada || 'A sua situação envolve este assunto?')}</p><a class="bt claro" href="${wa}" target="_blank" rel="noopener noreferrer">Falar com o advogado</a></div>
 ${related.length ? `<h2 class="sub">Leia também</h2>\n${links(related)}` : ''}
 </div>
 </div>`,
@@ -238,15 +251,45 @@ const inst = fs.readdirSync(INS_SRC).filter(f => f.endsWith('.md')).sort().map(f
 for (const p of inst) {
   fs.writeFileSync(path.join(INS_OUT, p.slug + '.html'), shell({
     title: p.data.seo_title, description: p.data.description, url: SITE_URL + p.href,
-    main: `<div class="capa"><div class="wrap">
+    main: `<div class="capa${p.data.cena ? ' com-cena' : ''}">${p.data.cena ? `<canvas id="cena-${p.data.cena}" aria-hidden="true"></canvas>` : ''}<div class="wrap">
 <p class="cat">Institucional</p>
-${h1(p.data.title)}
+${latim(h1(p.data.title))}
 <p class="lead">${esc(p.data.lead)}</p>
 </div></div>
 <div class="wrap corpo">
-<nav class="menu" aria-label="Institucional">${inst.map(o => `<a href="${o.href}"${o === p ? ' aria-current="page"' : ''}>${esc(o.data.title)}</a>`).join('')}<a href="/privacidade.html">Política de Privacidade</a></nav>
-<div class="texto"><div class="md">${marked.parse(p.content)}</div></div>
+<nav class="menu" aria-label="Institucional">${inst.map(o => `<a href="${o.href}"${o === p ? ' aria-current="page"' : ''}>${latim(esc(o.data.title))}</a>`).join('')}<a href="/privacidade.html">Política de Privacidade</a></nav>
+<div class="texto"><div class="md">${latim(marked.parse(p.content))}</div></div>
 </div>`,
+    scripts: p.data.cena ? CENAS : '',
+  }));
+}
+
+/* ============================================================
+   Página /contadores/ (texto em /paginas/contadores.md).
+   Lista sozinha os artigos com tag "Contadores".
+   ============================================================ */
+{
+  const { data, content } = matter(fs.readFileSync(path.join(__dirname, 'paginas', 'contadores.md'), 'utf8'));
+  const out = path.join(__dirname, 'contadores');
+  fs.mkdirSync(out, { recursive: true });
+  const wa = waLink(data.whatsapp);
+  const bt = c => `<a class="bt${c}" href="${wa}" target="_blank" rel="noopener noreferrer">Falar com o advogado</a>`;
+  fs.writeFileSync(path.join(out, 'index.html'), shell({
+    title: data.seo_title, description: data.description, url: `${SITE_URL}/contadores/`,
+    main: `<div class="capa"><div class="wrap">
+${h1(data.title)}
+<p class="lead">${esc(data.lead)}</p>
+${bt(' claro')}
+</div></div>
+<div class="wrap corpo">
+${lateral('')}
+<div class="texto" id="texto"><div class="md">${marked.parse(content)}</div>
+<h2 class="sub">Artigos para contadores</h2>
+${links(index.filter(a => a.tag === 'Contadores'))}
+<div class="azul"><p>${esc(data.chamada)}</p>${bt(' claro')}</div>
+</div>
+</div>`,
+    scripts: CENAS,
   }));
 }
 
@@ -260,6 +303,7 @@ const toIsoDate = d => { try { return new Date(d).toISOString().split('T')[0]; }
 const sitemapUrls = [
   { loc: `${SITE_URL}/`, lastmod: today },
   { loc: `${SITE_URL}/artigos/`, lastmod: today },
+  { loc: `${SITE_URL}/contadores/`, lastmod: today },
   { loc: `${SITE_URL}/privacidade.html`, lastmod: today },
   ...inst.map(p => ({ loc: SITE_URL + p.href, lastmod: today })),
   ...services.map(s => ({ loc: `${SITE_URL}/servicos/${s}.html`, lastmod: today })),
