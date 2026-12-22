@@ -11,7 +11,7 @@ related:
   - 2026-07-08-transacao-tributaria
 faq:
   - q: "Qual é o prazo para apresentar defesa contra um auto de infração?"
-    a: "Na esfera federal, a impugnação deve ser apresentada em 30 dias contados da ciência do auto de infração. Na esfera estadual, o prazo é definido pela legislação do estado — por isso o primeiro passo é conferir a data exata da ciência e o prazo indicado no próprio documento."
+    a: "Na esfera federal, a impugnação deve ser apresentada em 20 dias úteis, contados da ciência do auto de infração. Na esfera estadual, o prazo é definido pela legislação do estado — por isso o primeiro passo é conferir a data exata da ciência e o prazo indicado no próprio documento."
   - q: "Se eu apresentar defesa, a cobrança fica suspensa?"
     a: "Sim. Enquanto a defesa administrativa estiver em julgamento, a exigência do crédito tributário fica suspensa, e o débito não pode ser cobrado em execução fiscal."
   - q: "Vale mais a pena pagar com desconto ou se defender?"

@@ -1,51 +1,47 @@
 ---
-title: "Transação Tributária: negociação de débitos fiscais como instrumento de reorganização empresarial"
-excerpt: "A transação tributária permite negociar débitos com descontos de até 70% e parcelamento em até 133 vezes — e pode ser usada de forma proativa, não apenas em situações de crise."
-tag: "Planejamento Tributário"
-date: 2026-05-26
+title: "Dívida ativa da União: parcelamento, transação e defesa da empresa"
+excerpt: "A empresa com dívida ativa da União pode parcelar, negociar com desconto por meio da transação ou contestar a cobrança indevida. A negociação vale como confissão da dívida. Por isso, prescrição e erros de cálculo devem ser verificados antes da adesão."
+resumo: "A empresa com dívida ativa da União pode parcelar, negociar com desconto por meio da transação ou contestar a cobrança indevida. A negociação vale como confissão da dívida. Por isso, prescrição e erros de cálculo devem ser verificados antes da adesão."
+tag: "Dívida ativa"
+date: 2026-12-22
+chamada: "A sua empresa tem dívida ativa da União?"
+whatsapp: "Minha empresa tem dívida ativa da União e gostaria de tratar do assunto."
+related:
+  - 2026-07-08-execucao-fiscal-bloqueio-contas
+  - certidao-negativa-recusada
+fontes:
+  - texto: "Lei nº 13.988/2020, arts. 3º, 4º e 11"
+    url: "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13988.htm"
+  - texto: "Lei nº 10.522/2002, art. 10"
+  - texto: "Constituição Federal, art. 195, § 11"
+  - texto: "Lei nº 12.016/2009, arts. 1º, 7º, III, e 23"
+  - texto: "STJ, Tema 1.012 (REsp 1.696.270/MG)"
+  - texto: "PGFN, parcelamento sem garantia"
+    url: "https://www.gov.br/pt-br/servicos/parcelar-debitos-inscritos-em-divida-ativa-da-uniao-ate-quinze-milhoes-reais"
 ---
 
-A transação tributária é o mecanismo pelo qual o contribuinte e a Fazenda Pública celebram um acordo para extinção de débitos fiscais, com possibilidade de redução de multas e juros e parcelamento em condições diferenciadas. Tem fundamento no artigo 171 do Código Tributário Nacional e foi regulamentada, na esfera federal, pela Lei nº 13.988/2020, que estabeleceu as condições em que a Procuradoria-Geral da Fazenda Nacional (PGFN) e a Receita Federal podem transacionar créditos tributários.
+A empresa precisa da certidão para assinar um contrato e aceita a primeira negociação que o sistema oferece. Meses depois, descobre que parte da dívida já estava prescrita.
 
-## Dívida ativa ou fase administrativa: a distinção que define a estratégia
+## O que é a dívida ativa
 
-O primeiro ponto a verificar é em qual fase o débito está — porque isso muda quem negocia e sob quais regras:
+É o débito que não foi pago no prazo e passou a ser cobrado pela Procuradoria-Geral da Fazenda Nacional (PGFN).
 
-- Débitos já inscritos em dívida ativa são negociados com a PGFN.
-- Débitos ainda em cobrança administrativa ou em contencioso na Receita Federal seguem rito próprio.
+## O que acontece quando a dívida não é paga
 
-Cada regime tem critérios de elegibilidade, percentuais de desconto e condições de parcelamento específicos — não é possível tratar os dois como se fossem o mesmo caminho.
+A empresa perde a certidão de regularidade e pode ser incluída no Cadin. A dívida pode ser protestada em cartório e cobrada em execução fiscal, com bloqueio de contas e penhora de bens.
 
-## Como funciona a negociação com a PGFN
+## Como a dívida pode ser negociada
 
-Na esfera da PGFN, as negociações contemplam débitos de até R$ 45 milhões e se organizam em quatro modalidades principais. A mais abrangente é estruturada com base na capacidade de pagamento do contribuinte:
+O parcelamento comum divide o débito em até 60 prestações, sem desconto.
 
-- Desconto de até 100% sobre juros, multas e encargos legais, respeitado o limite de 65% sobre o valor total da inscrição — limite que sobe para 70% no caso de pessoas físicas, microempresas e empresas de pequeno porte.
-- Entrada de 6% do valor consolidado, que pode ser fracionada em até seis prestações.
-- Saldo remanescente em até 114 parcelas mensais — prazo que se estende a 133 parcelas para os perfis com tratamento diferenciado.
+A transação é um acordo com condições definidas em edital. O desconto alcança juros, multas e encargos, nunca o valor principal do tributo. Chega a 65% do total, com prazo de até 120 meses. Para microempresas e empresas de pequeno porte, os limites são de 70% e 145 meses. As contribuições previdenciárias têm prazo máximo de 60 meses.
 
-## Débitos classificados como irrecuperáveis
+O desconto depende da capacidade de pagamento que a PGFN atribui à empresa. Se essa avaliação não corresponde à realidade, cabe pedido de revisão.
 
-Existe ainda uma categoria à parte, que abrange, entre outros:
+O acordo descumprido é rescindido. A empresa perde os descontos e fica dois anos sem poder fazer nova transação.
 
-- créditos inscritos há mais de 15 anos sem garantia;
-- débitos de empresas em recuperação judicial.
+## Quando a cobrança ou a recusa é indevida
 
-Para esses casos, as condições de desconto seguem os mesmos patamares descritos acima, com ajustes nas condições de entrada e no prazo de parcelamento.
+A dívida prescrita, já paga ou calculada a maior pode ser anulada na Justiça, com pedido de suspensão imediata da cobrança.
 
-## Por que negociar mesmo sem estar em crise
-
-A transação tributária não serve só para situações de dificuldade financeira imediata. Uma empresa com passivo tributário relevante — ainda que suportável no curto prazo — pode enfrentar restrições objetivas enquanto a regularidade fiscal não estiver restabelecida:
-
-- impedimento em licitações;
-- dificuldade de acesso a crédito;
-- bloqueio na distribuição de resultados;
-- entraves em operações societárias.
-
-Nesses cenários, a negociação estruturada do débito, com aproveitamento dos descontos disponíveis, pode ser mais eficiente do que o pagamento integral ou do que manter o contencioso em aberto por anos.
-
-Leia também:
-- [Recuperação de créditos tributários no Lucro Real: as teses mais pacíficas](/artigos/2026-07-23-recuperacao-creditos-lucro-real-teses.html)
-- [Fatiamento de empresa e Simples Nacional: quando dividir o negócio vira crime tributário](/artigos/2024-09-10-fatiamento-empresa-simples-nacional-grupo-economico.html)
-
-Se sua empresa tem passivo tributário em aberto, fale com a nossa equipe para entender em qual modalidade o débito se enquadra e quais descontos e prazos são aplicáveis ao seu caso.
+Há também o erro na própria negociação: a adesão recusada sem fundamento, a rescisão sem direito de defesa ou a parcela paga que o sistema não reconheceu. Nesses casos, cabe mandado de segurança, com pedido de liminar. O prazo, em regra, é de 120 dias.

@@ -1,1350 +1,191 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Advogado Tributarista em Manaus | GAT Advocacia Tributária</title>
-  <meta name="description" content="Defesa de autuações fiscais, planejamento tributário e recuperação de créditos, com atuação nacional e foco nos incentivos da Zona Franca de Manaus (SUFRAMA)." />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#121212" />
-  <script src="/gat-analytics.js"></script>
-  <link rel="canonical" href="https://gat.adv.br/" />
-
-  <!-- Open Graph / Twitter -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="GAT — Gonçalves Advocacia Tributária" />
-  <meta property="og:locale" content="pt_BR" />
-  <meta property="og:url" content="https://gat.adv.br/" />
-  <meta property="og:title" content="Advogado Tributarista em Manaus | GAT Advocacia Tributária" />
-  <meta property="og:description" content="Defesa de autuações fiscais, planejamento tributário e recuperação de créditos, com atuação nacional e foco nos incentivos da Zona Franca de Manaus (SUFRAMA)." />
-  <meta property="og:image" content="https://gat.adv.br/gat-horizontal.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Advogado Tributarista em Manaus | GAT Advocacia Tributária" />
-  <meta name="twitter:description" content="Defesa de autuações fiscais, planejamento tributário e recuperação de créditos, com atuação nacional e foco nos incentivos da Zona Franca de Manaus (SUFRAMA)." />
-  <meta name="twitter:image" content="https://gat.adv.br/gat-horizontal.png" />
-
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
-  <link rel="icon" type="image/png" sizes="256x256" href="favicon.png" />
-  <link rel="apple-touch-icon" href="favicon.png" />
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
-
-  <!-- Structured data: LegalService -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LegalService",
-    "name": "GAT — Gonçalves Advocacia Tributária",
-    "alternateName": "GAT Advocacia Tributária",
-    "image": "https://gat.adv.br/gat-horizontal.png",
-    "logo": "https://gat.adv.br/gat-classico.png",
-    "url": "https://gat.adv.br/",
-    "telephone": "+5592981267195",
-    "email": "raphael@gat.adv.br",
-    "priceRange": "$$",
-    "sameAs": ["https://www.tiktok.com/@gat.advocacia"],
-    "areaServed": "BR",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Manaus",
-      "addressRegion": "AM",
-      "addressCountry": "BR"
-    },
-    "founder": {
-      "@type": "Person",
-      "name": "Raphael da Silva Gonçalves",
-      "jobTitle": "Advogado",
-      "identifier": "OAB/AM 18.561"
-    },
-    "knowsAbout": [
-      "Direito Tributário",
-      "Autuações Fiscais",
-      "Planejamento Tributário",
-      "Recuperação de Créditos Tributários",
-      "Execução Fiscal",
-      "Zona Franca de Manaus",
-      "Tributação de Pessoas Físicas"
-    ]
-  }
-  </script>
-
-  <style>
-    /* ============================================================
-       RESET & VARIÁVEIS (Dark Mode Elite)
-       ============================================================ */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    :root {
-      /* Paleta Noir */
-      --bg: #121212;             /* Fundo geral mais escuro */
-      --bg-card: #1E1E1E;        /* Fundo dos cartões */
-      --bg-card-hover: #2A2A2A;  /* Fundo do cartão ao passar o mouse */
-      --text-main: #F5F5F7;      /* Branco acinzentado para títulos */
-      --text-body: #C0C0C5;      /* Cinza claro para leitura longa */
-      --muted: #7A7A80;          /* Cinza médio para tags/descrições */
-      --border-soft: rgba(255, 255, 255, 0.06); /* Borda sutil de vidro escuro */
-      --button-bg: #000000;      /* Preto absoluto para CTA */
-      --button-text: #FFFFFF;
-      --green: #2E8B57;          /* Um verde escuro e sóbrio (Seagreen) */
-      --maxw: 1200px;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--bg);
-      color: var(--text-body);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-weight: 400;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
-
-    section[id] { scroll-margin-top: 90px; }
-
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-
-    /* ============================================================
-       TIPOGRAFIA
-       ============================================================ */
-    .serif {
-      font-family: 'Source Serif 4', Georgia, serif;
-    }
-    .serif-italic {
-      font-family: 'Source Serif 4', Georgia, serif;
-      font-style: italic;
-    }
-
-    /* ============================================================
-       MOTION — reveals de scroll e de carga
-       (dentro da media query: quem prefere menos movimento
-       vê tudo imediatamente, sem estados escondidos)
-       ============================================================ */
-    @media (prefers-reduced-motion: no-preference) {
-      .reveal {
-        opacity: 0;
-        transform: translateY(18px);
-        animation: rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-      }
-      .reveal.d1 { animation-delay: 0.08s; }
-      .reveal.d2 { animation-delay: 0.2s; }
-      .reveal.d3 { animation-delay: 0.32s; }
-      .reveal.d4 { animation-delay: 0.44s; }
-      @keyframes rise { to { opacity: 1; transform: translateY(0); } }
-
-      .inview {
-        opacity: 0;
-        transform: translateY(22px);
-        transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
-                    transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
-      }
-      .inview.is-visible { opacity: 1; transform: translateY(0); }
-      .inview.dl1 { transition-delay: 0.08s; }
-      .inview.dl2 { transition-delay: 0.16s; }
-      .inview.dl3 { transition-delay: 0.24s; }
-    }
-
-    /* ============================================================
-       NAVBAR
-       ============================================================ */
-    .navbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
-      padding: 19px 36px;
-      background: rgba(18, 18, 18, 0.75);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border-soft);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      max-width: var(--maxw);
-      margin: 0 auto;
-      transition: background 0.3s ease;
-    }
-    .navbar.scrolled {
-      background: rgba(18, 18, 18, 0.92);
-    }
-    .navbar .logo {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      color: var(--text-main);
-    }
-    .navbar .logo img {
-      width: 38px;
-      height: 38px;
-      display: block;
-    }
-    .navbar .logo .logo-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.2;
-    }
-    .navbar .logo .logo-name {
-      font-family: 'Source Serif 4', Georgia, serif;
-      font-size: 19px;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--text-main);
-    }
-    .navbar .logo .logo-sub {
-      font-family: 'Source Serif 4', Georgia, serif;
-      font-size: 9px;
-      font-weight: 400;
-      letter-spacing: 0.31em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-    .navbar .menu-btn {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(255, 255, 255, 0.1);
-      color: var(--text-main);
-      border: 1px solid var(--border-soft);
-      padding: 8px 18px 8px 20px;
-      border-radius: 100px;
-      font-family: 'Inter', sans-serif;
-      font-size: 14px;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.3s ease;
-    }
-    .navbar .menu-btn:hover {
-      background: rgba(255, 255, 255, 0.2);
-    }
-    .navbar .menu-btn svg {
-      width: 16px;
-      height: 16px;
-      stroke: currentColor;
-      stroke-width: 2;
-      fill: none;
-    }
-
-    /* ===== DRAWER ===== */
-    .drawer {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: var(--bg);
-      z-index: 99;
-      padding: 80px 36px 40px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      transform: translateY(-100%);
-      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-      opacity: 0;
-      pointer-events: none;
-    }
-    .drawer.open {
-      transform: translateY(0);
-      opacity: 1;
-      pointer-events: auto;
-    }
-    .drawer .links {
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
-      text-align: center;
-    }
-    .drawer .links a {
-      font-size: 48px;
-      font-weight: 500;
-      letter-spacing: -0.04em;
-      color: var(--text-main);
-      text-decoration: none;
-      transition: color 0.3s ease;
-    }
-    .drawer .links a:hover {
-      color: var(--muted);
-    }
-    .drawer .footer {
-      position: absolute;
-      bottom: 40px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    /* ============================================================
-       HERO
-       ============================================================ */
-    .hero {
-      min-height: 780px;
-      padding: 160px 36px 120px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-      background: var(--bg);
-    }
-
-    /* Glow suave atrás do título */
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 30%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 900px;
-      height: 500px;
-      background: radial-gradient(ellipse, rgba(255, 255, 255, 0.045), transparent 65%);
-      pointer-events: none;
-      z-index: 0;
-    }
-    .hero > * { position: relative; z-index: 1; }
-
-    /* ===== CURVED LINES ===== */
-    .lines-left,
-    .lines-right {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      z-index: 0;
-      pointer-events: none;
-    }
-    .lines-left { left: 24px; }
-    .lines-right { right: 24px; }
-    .line-item {
-      width: 60px;
-      height: 14px;
-      border: 2.5px solid rgba(255, 255, 255, 0.05);
-      opacity: 0;
-      animation: line-pulse 5s ease-in-out infinite;
-    }
-    .lines-left .line-item { border-left: none; border-radius: 0 80% 80% 0; }
-    .lines-right .line-item { border-right: none; border-radius: 80% 0 0 80%; }
-
-    .lines-left .line-item:nth-child(1) { animation-delay: 0.0s; width: 60px; }
-    .lines-left .line-item:nth-child(2) { animation-delay: 0.25s; width: 70px; }
-    .lines-left .line-item:nth-child(3) { animation-delay: 0.5s; width: 80px; }
-    .lines-left .line-item:nth-child(4) { animation-delay: 0.75s; width: 90px; }
-    .lines-left .line-item:nth-child(5) { animation-delay: 1.0s; width: 100px; }
-    .lines-left .line-item:nth-child(6) { animation-delay: 1.25s; width: 110px; }
-    .lines-left .line-item:nth-child(7) { animation-delay: 1.5s; width: 120px; }
-    .lines-left .line-item:nth-child(8) { animation-delay: 1.75s; width: 130px; }
-    .lines-left .line-item:nth-child(9) { animation-delay: 2.0s; width: 140px; }
-    .lines-left .line-item:nth-child(10) { animation-delay: 2.25s; width: 150px; }
-    .lines-left .line-item:nth-child(11) { animation-delay: 2.5s; width: 160px; }
-    .lines-left .line-item:nth-child(12) { animation-delay: 2.75s; width: 170px; }
-    .lines-left .line-item:nth-child(13) { animation-delay: 3.0s; width: 180px; }
-    .lines-left .line-item:nth-child(14) { animation-delay: 3.25s; width: 190px; }
-    .lines-left .line-item:nth-child(15) { animation-delay: 3.5s; width: 200px; }
-    .lines-left .line-item:nth-child(16) { animation-delay: 3.75s; width: 210px; }
-    .lines-left .line-item:nth-child(17) { animation-delay: 4.0s; width: 220px; }
-    .lines-left .line-item:nth-child(18) { animation-delay: 4.25s; width: 230px; }
-    .lines-left .line-item:nth-child(19) { animation-delay: 4.5s; width: 240px; }
-    .lines-left .line-item:nth-child(20) { animation-delay: 4.75s; width: 250px; }
-
-    .lines-right .line-item:nth-child(1) { animation-delay: 0.0s; width: 60px; }
-    .lines-right .line-item:nth-child(2) { animation-delay: 0.25s; width: 70px; }
-    .lines-right .line-item:nth-child(3) { animation-delay: 0.5s; width: 80px; }
-    .lines-right .line-item:nth-child(4) { animation-delay: 0.75s; width: 90px; }
-    .lines-right .line-item:nth-child(5) { animation-delay: 1.0s; width: 100px; }
-    .lines-right .line-item:nth-child(6) { animation-delay: 1.25s; width: 110px; }
-    .lines-right .line-item:nth-child(7) { animation-delay: 1.5s; width: 120px; }
-    .lines-right .line-item:nth-child(8) { animation-delay: 1.75s; width: 130px; }
-    .lines-right .line-item:nth-child(9) { animation-delay: 2.0s; width: 140px; }
-    .lines-right .line-item:nth-child(10) { animation-delay: 2.25s; width: 150px; }
-    .lines-right .line-item:nth-child(11) { animation-delay: 2.5s; width: 160px; }
-    .lines-right .line-item:nth-child(12) { animation-delay: 2.75s; width: 170px; }
-    .lines-right .line-item:nth-child(13) { animation-delay: 3.0s; width: 180px; }
-    .lines-right .line-item:nth-child(14) { animation-delay: 3.25s; width: 190px; }
-    .lines-right .line-item:nth-child(15) { animation-delay: 3.5s; width: 200px; }
-    .lines-right .line-item:nth-child(16) { animation-delay: 3.75s; width: 210px; }
-    .lines-right .line-item:nth-child(17) { animation-delay: 4.0s; width: 220px; }
-    .lines-right .line-item:nth-child(18) { animation-delay: 4.25s; width: 230px; }
-    .lines-right .line-item:nth-child(19) { animation-delay: 4.5s; width: 240px; }
-    .lines-right .line-item:nth-child(20) { animation-delay: 4.75s; width: 250px; }
-
-    @keyframes line-pulse {
-      0% { opacity: 0; transform: scale(1); }
-      15% { opacity: 0.6; }
-      70% { opacity: 0.2; }
-      100% { opacity: 0; transform: scale(0.85); }
-    }
-
-    /* ===== TICKER / MARQUEE ===== */
-    .ticker {
-      max-width: 700px;
-      height: 36px;
-      overflow: hidden;
-      mask-image: linear-gradient(90deg, transparent 0%, black 12%, black 88%, transparent 100%);
-      -webkit-mask-image: linear-gradient(90deg, transparent 0%, black 12%, black 88%, transparent 100%);
-      margin-bottom: 32px;
-    }
-    .ticker-track {
-      display: flex;
-      gap: 8px;
-      animation: marquee-left 30s linear infinite;
-      width: max-content;
-    }
-    .ticker-track span {
-      flex-shrink: 0;
-      padding: 6px 14px;
-      border-radius: 100px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid var(--border-soft);
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-
-    @keyframes marquee-left {
-      from { transform: translateX(0); }
-      to { transform: translateX(-50%); }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .ticker-track { animation: none; }
-      .line-item, .hero .lines-top .line-item { animation: none; opacity: 0.25; }
-    }
-
-    /* ===== TITLE ===== */
-    .hero h1 {
-      max-width: 700px;
-      font-size: 74px;
-      font-weight: 600;
-      letter-spacing: -0.05em;
-      line-height: 1.1;
-      margin: 0 auto;
-      color: var(--text-main);
-    }
-
-    /* ===== SUBTITLE ===== */
-    .hero .sub {
-      max-width: 650px;
-      font-size: 17px;
-      line-height: 1.6;
-      color: var(--text-body);
-      margin: 16px auto 28px;
-    }
-
-    /* ===== CTA ROW ===== */
-    .cta-row {
-      display: flex;
-      gap: 16px;
-      align-items: center;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-    .btn-primary {
-      height: 56px;
-      padding: 18px 30px;
-      border-radius: 100px;
-      background: var(--button-bg);
-      color: var(--button-text);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      font-family: 'Inter', sans-serif;
-      font-size: 15px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.3s ease;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      border-color: var(--text-body);
-    }
-
-    .btn-book {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      border: 1px solid var(--border-soft);
-      background: rgba(255, 255, 255, 0.05);
-      border-radius: 100px;
-      padding: 8px 24px 8px 8px;
-      cursor: pointer;
-      transition: all 0.3s ease;
-      text-decoration: none;
-    }
-    .btn-book:hover {
-      background: rgba(255, 255, 255, 0.1);
-      transform: translateY(-2px);
-    }
-    .btn-book .avatar-placeholder {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: var(--button-bg);
-      color: var(--button-text);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 16px;
-      font-weight: 600;
-      flex-shrink: 0;
-      font-family: 'Inter', sans-serif;
-    }
-    .btn-book .texts {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      line-height: 1.2;
-    }
-    .btn-book .texts .primary {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--text-main);
-    }
-    .btn-book .texts .secondary {
-      font-size: 12px;
-      font-weight: 500;
-      color: var(--muted);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .btn-book .texts .secondary .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--green);
-      display: inline-block;
-    }
-
-    /* ===== PROGRESSIVE BLUR ===== */
-    .hero-blur {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      height: 178px;
-      background: linear-gradient(to bottom, transparent 0%, rgba(18,18,18,0.4) 40%, #121212 100%);
-      pointer-events: none;
-      z-index: 1;
-    }
-
-    /* ============================================================
-       LAYOUT DA ABORDAGEM COM IMAGEM
-       ============================================================ */
-    .abordagem-layout {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      align-items: center;
-      margin-top: 20px;
-    }
-    .abordagem-texto {
-      display: flex;
-      flex-direction: column;
-    }
-    /* Dentro da coluna de texto, os 4 cards ficam 2x2 — em 3 colunas
-       eles espremem uma palavra por linha */
-    .abordagem-texto .grid-3 {
-      grid-template-columns: repeat(2, 1fr);
-    }
-    .abordagem-imagem {
-      width: 100%;
-      border-radius: 20px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
-      object-fit: cover;
-      height: 450px;
-      filter: grayscale(40%) brightness(0.7) contrast(1.1);
-      opacity: 0.9;
-      transition: filter 0.5s ease, opacity 0.5s ease;
-    }
-    .abordagem-imagem:hover {
-      filter: grayscale(10%) brightness(0.85) contrast(1.05);
-      opacity: 1;
-    }
-
-    /* ============================================================
-       SEÇÕES DE CONTEÚDO
-       ============================================================ */
-    .section {
-      padding: 80px 36px;
-      max-width: var(--maxw);
-      margin: 0 auto;
-    }
-    .section .label {
-      font-size: 13px;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--muted);
-      margin-bottom: 8px;
-    }
-    .section h2 {
-      font-size: 48px;
-      font-weight: 600;
-      letter-spacing: -0.05em;
-      line-height: 1.1;
-      margin-bottom: 16px;
-      color: var(--text-main);
-    }
-    .section .desc {
-      font-size: 17px;
-      color: var(--text-body);
-      max-width: 580px;
-      line-height: 1.6;
-    }
-
-    /* Grid de serviços (Dark Glassmorphism + spotlight do mouse) */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      margin-top: 40px;
-    }
-    .grid-3 .card {
-      position: relative;
-      overflow: hidden;
-      background: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      border-radius: 20px;
-      padding: 32px 24px;
-      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    }
-    .grid-3 .card::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.07), transparent 60%);
-      opacity: 0;
-      transition: opacity 0.35s ease;
-      pointer-events: none;
-    }
-    .grid-3 .card:hover {
-      transform: translateY(-6px);
-      background: var(--bg-card-hover);
-      border-color: rgba(255, 255, 255, 0.2);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
-    }
-    .grid-3 .card:hover::after { opacity: 1; }
-    .grid-3 .card .tag {
-      font-size: 12px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 12px;
-    }
-    .grid-3 .card h3 {
-      font-size: 20px;
-      font-weight: 600;
-      letter-spacing: -0.03em;
-      margin-bottom: 8px;
-      color: var(--text-main);
-    }
-    .grid-3 .card p {
-      font-size: 15px;
-      color: var(--text-body);
-      line-height: 1.6;
-    }
-    .grid-3 .card .card-link {
-      position: relative;
-      z-index: 1;
-      display: inline-block;
-      margin-top: 16px;
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--text-main);
-      text-decoration: none;
-      transition: transform 0.3s ease;
-    }
-    .grid-3 .card .card-link:hover { transform: translateX(4px); }
-
-    /* Lista de artigos */
-    .article-list {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      margin-top: 32px;
-    }
-    .article-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 20px 0;
-      border-bottom: 1px solid var(--border-soft);
-      transition: all 0.3s ease;
-      text-decoration: none;
-      color: inherit;
-    }
-    .article-row:hover {
-      padding-left: 12px;
-      border-color: rgba(255, 255, 255, 0.2);
-    }
-    .article-row .meta {
-      display: flex;
-      gap: 16px;
-      align-items: center;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .article-row .meta .tag {
-      font-weight: 600;
-      color: var(--text-main);
-    }
-    .article-row h4 {
-      font-size: 17px;
-      font-weight: 500;
-      letter-spacing: -0.02em;
-      color: var(--text-main);
-    }
-    .article-row .arrow {
-      font-size: 18px;
-      color: var(--muted);
-      transition: all 0.3s ease;
-    }
-    .article-row:hover .arrow {
-      transform: translateX(6px);
-      color: var(--text-main);
-    }
-
-    /* Contato */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 48px;
-      margin-top: 32px;
-      padding: 40px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      border-radius: 20px;
-    }
-    .contact-grid .info h3 {
-      font-size: 24px;
-      font-weight: 600;
-      letter-spacing: -0.03em;
-      margin-bottom: 4px;
-      color: var(--text-main);
-    }
-    .contact-grid .info .oab {
-      font-size: 14px;
-      color: var(--muted);
-      margin-bottom: 16px;
-    }
-    .contact-grid .info .phone {
-      font-size: 20px;
-      font-weight: 600;
-      margin-top: 8px;
-      color: var(--text-main);
-    }
-    .contact-grid .form input,
-    .contact-grid .form textarea {
-      width: 100%;
-      padding: 12px 16px;
-      border: 1px solid var(--border-soft);
-      border-radius: 8px;
-      font-family: 'Inter', sans-serif;
-      font-size: 15px;
-      transition: border-color 0.3s ease;
-      background: var(--bg);
-      color: var(--text-main);
-    }
-    .contact-grid .form input::placeholder,
-    .contact-grid .form textarea::placeholder {
-      color: var(--muted);
-    }
-    .contact-grid .form input:focus,
-    .contact-grid .form textarea:focus {
-      outline: none;
-      border-color: var(--text-body);
-    }
-    .contact-grid .form .row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-    .contact-grid .form textarea {
-      min-height: 100px;
-      resize: vertical;
-      margin-bottom: 12px;
-    }
-    .contact-grid .form .btn-primary {
-      width: 100%;
-      justify-content: center;
-    }
-
-    /* ============================================================
-       FOOTER
-       ============================================================ */
-    .footer {
-      padding: 40px 36px;
-      max-width: var(--maxw);
-      margin: 0 auto;
-      border-top: 1px solid var(--border-soft);
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 24px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-    .footer a {
-      color: var(--text-body);
-      text-decoration: none;
-      transition: color 0.3s ease;
-    }
-    .footer a:hover {
-      color: var(--text-main);
-    }
-
-    /* ============================================================
-       RESPONSIVE
-       ============================================================ */
-    @media (max-width: 1200px) {
-      .hero {
-        padding: 140px 32px 110px;
-      }
-      .hero h1 {
-        font-size: clamp(56px, 8vw, 68px);
-      }
-      .navbar {
-        padding: 16px 32px;
-      }
-      .drawer .links a {
-        font-size: 40px;
-      }
-    }
-
-    @media (max-width: 810px) {
-      .hero {
-        min-height: 720px;
-        padding: 120px 24px 96px;
-      }
-      .lines-left, .lines-right { display: none; }
-
-      .hero .lines-top {
-        display: flex;
-        gap: 6px;
-        margin-bottom: 20px;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-      .hero .lines-top .line-item {
-        width: 40px;
-        height: 6px;
-        border: 2px solid rgba(255, 255, 255, 0.05);
-        border-bottom: none;
-        border-radius: 80% 80% 0 0;
-        opacity: 0;
-        animation: line-pulse 5s ease-in-out infinite;
-      }
-      .hero .lines-top .line-item:nth-child(1) { animation-delay: 0.0s; }
-      .hero .lines-top .line-item:nth-child(2) { animation-delay: 0.25s; }
-      .hero .lines-top .line-item:nth-child(3) { animation-delay: 0.5s; }
-      .hero .lines-top .line-item:nth-child(4) { animation-delay: 0.75s; }
-      .hero .lines-top .line-item:nth-child(5) { animation-delay: 1.0s; }
-      .hero .lines-top .line-item:nth-child(6) { animation-delay: 1.25s; }
-      .hero .lines-top .line-item:nth-child(7) { animation-delay: 1.5s; }
-      .hero .lines-top .line-item:nth-child(8) { animation-delay: 1.75s; }
-      .hero .lines-top .line-item:nth-child(9) { animation-delay: 2.0s; }
-      .hero .lines-top .line-item:nth-child(10) { animation-delay: 2.25s; }
-      .hero .lines-top .line-item:nth-child(11) { animation-delay: 2.5s; }
-      .hero .lines-top .line-item:nth-child(12) { animation-delay: 2.75s; }
-      .hero .lines-top .line-item:nth-child(13) { animation-delay: 3.0s; }
-      .hero .lines-top .line-item:nth-child(14) { animation-delay: 3.25s; }
-      .hero .lines-top .line-item:nth-child(15) { animation-delay: 3.5s; }
-      .hero .lines-top .line-item:nth-child(16) { animation-delay: 3.75s; }
-      .hero .lines-top .line-item:nth-child(17) { animation-delay: 4.0s; }
-      .hero .lines-top .line-item:nth-child(18) { animation-delay: 4.25s; }
-      .hero .lines-top .line-item:nth-child(19) { animation-delay: 4.5s; }
-      .hero .lines-top .line-item:nth-child(20) { animation-delay: 4.75s; }
-
-      .hero h1 { font-size: clamp(38px, 12vw, 48px); }
-      .cta-row { flex-direction: column; width: 100%; max-width: 320px; margin: 0 auto; }
-      .cta-row .btn-primary, .cta-row .btn-book { width: 100%; justify-content: center; }
-      .grid-3 { grid-template-columns: 1fr; }
-      .contact-grid { grid-template-columns: 1fr; padding: 24px; }
-      .contact-grid .form .row { grid-template-columns: 1fr; }
-      .drawer .links a { font-size: 32px; }
-      .navbar { padding: 14px 20px; }
-      .navbar .logo img { width: 32px; height: 32px; }
-      .navbar .logo .logo-name { font-size: 16px; }
-      .navbar .logo .logo-sub { font-size: 7.5px; }
-      .section { padding: 60px 20px; }
-      .hero .sub { font-size: 16px; }
-
-      .abordagem-layout { grid-template-columns: 1fr; gap: 24px; }
-      .abordagem-imagem { height: 250px; }
-      .abordagem-texto .grid-3 { grid-template-columns: 1fr; }
-    }
-
-    .hero .lines-top { display: none; }
-    @media (max-width: 810px) {
-      .hero .lines-top { display: flex; }
-    }
-  </style>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Advocacia tributária para empresas | GAT, atendimento em todo o Brasil</title>
+<meta name="description" content="Advocacia tributária para empresas de todo o Brasil: autuações, execução fiscal, dívida ativa, Cadin, certidões, recuperação de tributos e Zona Franca de Manaus."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<meta name="theme-color" content="#252942"/>
+<script src="/gat-analytics.js"></script>
+<link rel="canonical" href="https://gat.adv.br/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="GAT, Gonçalves Advocacia Tributária"/>
+<meta property="og:locale" content="pt_BR"/>
+<meta property="og:url" content="https://gat.adv.br/"/>
+<meta property="og:title" content="Advocacia tributária para empresas | GAT, atendimento em todo o Brasil"/>
+<meta property="og:description" content="Advocacia tributária para empresas de todo o Brasil: autuações, execução fiscal, dívida ativa, Cadin, certidões, recuperação de tributos e Zona Franca de Manaus."/>
+<meta property="og:image" content="https://gat.adv.br/gat-horizontal.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"/>
+<link rel="apple-touch-icon" href="/favicon.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/gat.css"/>
+<style>
+.hero{min-height:560px}
+@media(max-width:899px){.hero{min-height:0;justify-content:flex-start!important;padding-bottom:380px!important}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LegalService", "name": "GAT, Gonçalves Advocacia Tributária", "alternateName": "GAT Advocacia Tributária", "image": "https://gat.adv.br/gat-horizontal.png", "logo": "https://gat.adv.br/gat-classico.png", "url": "https://gat.adv.br/", "telephone": "+5592981267195", "email": "raphael@gat.adv.br", "priceRange": "$$", "sameAs": ["https://www.tiktok.com/@gat.advocacia"], "areaServed": "BR", "address": {"@type": "PostalAddress", "addressLocality": "Manaus", "addressRegion": "AM", "addressCountry": "BR"}, "founder": {"@type": "Person", "name": "Raphael da Silva Gonçalves", "jobTitle": "Advogado", "identifier": "OAB/AM 18.561"}, "knowsAbout": ["Direito Tributário", "Dívida ativa da União", "Transação tributária", "Execução fiscal", "Cadin", "Certidão de regularidade fiscal", "Autuações fiscais", "Recuperação de tributos", "Reforma tributária", "Zona Franca de Manaus"]}</script>
 </head>
 <body>
+<div style="background: #ffffff; color: #252942; font-family: 'EB Garamond', Georgia, serif; font-size: 20px; line-height: 1.5">
 
-  <!-- ============================================================
-       NAVBAR
-       ============================================================ -->
-  <nav class="navbar" id="navbar">
-    <a class="logo" href="/">
-      <img src="gat-marca.png" alt="" width="38" height="38" />
-      <span class="logo-text">
-        <span class="logo-name">Gonçalves</span>
-        <span class="logo-sub">Advocacia Tributária</span>
-      </span>
-    </a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer">
-      Menu
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
-    </button>
-  </nav>
+<header style="border-bottom: 1px solid #d5d8e0">
+<div style="max-width: 1248px; margin: 0 auto; padding: 20px clamp(20px, 6vw, 96px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 40px">
+<a href="#inicio" aria-label="GAT, Gonçalves Advocacia Tributária" style="display: flex; align-items: center; gap: 16px; text-decoration: none; color: #252942">
+<span style="width: 52px; height: 52px; box-sizing: border-box; background: #252942; padding: 4px; display: flex; flex: none"><span style="flex: 1; border: 1px solid #8d93ad; color: #ffffff; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 21px; line-height: 1">GA<span style="font-size: 10px; align-self: flex-start; margin-top: 11px">T</span></span></span>
+<span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-weight: 600; font-size: 22px; letter-spacing: 0.12em">GONÇALVES</span><span style="font-size: 15px; color: #565c73">Advocacia Tributária</span></span>
+</a>
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 0 28px; font-family: 'Public Sans', sans-serif; font-size: 15px">
+<a href="#publicacoes" style="text-decoration: none; padding: 12px 0">Publicações</a>
+<a href="#atuacao" style="text-decoration: none; padding: 12px 0">Atuação</a>
+<a href="#departamentos" style="text-decoration: none; padding: 12px 0">Departamentos</a>
+<a href="#escritorio" style="text-decoration: none; padding: 12px 0">Escritório</a>
+<a href="#contato" style="text-decoration: none; padding: 12px 0">Contato</a>
+</nav>
+</div>
+</header>
 
-  <!-- ============================================================
-       DRAWER
-       ============================================================ -->
-  <div class="drawer" id="drawer">
-    <div class="links">
-      <a href="#abordagem">Abordagem</a>
-      <a href="#areas">Áreas</a>
-      <a href="#artigos">Artigos</a>
-      <a href="#contato">Contato</a>
-    </div>
-    <div class="footer">© 2026 GAT · Gonçalves Advocacia Tributária</div>
-  </div>
+<main>
+<section id="inicio" style="position: relative; overflow: hidden; background: #d9dde7">
+<canvas id="cena-inicio" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas>
+<div class="hero" style="position: relative; pointer-events: none; max-width: 1248px; margin: 0 auto; padding: clamp(48px, 7vw, 104px) clamp(20px, 6vw, 96px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start">
+<h1 style="margin: 0; max-width: 14ch; font-weight: 400; font-size: clamp(38px, 4.9vw, 68px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance">Advocacia tributária para empresas, do exame dos documentos à decisão final.</h1>
+<p style="margin: 28px 0 0; max-width: 40ch; font-size: clamp(20px, 1.6vw, 22px); color: #333956">Atuação em todo o país, na via administrativa e judicial, em autuações, execuções fiscais, negociação de dívidas com a Fazenda, recuperação de tributos e planejamento.</p>
+<a href="#contato" style="pointer-events: auto; margin-top: 32px; font-family: 'Public Sans', sans-serif; font-size: 16px; font-weight: 500; background: #252942; color: #ffffff; text-decoration: none; padding: 17px 28px">Falar com o escritório</a>
+</div>
+</section>
 
-  <!-- ============================================================
-       HERO
-       ============================================================ -->
-  <section class="hero" id="top">
-    <!-- Curved lines - left -->
-    <div class="lines-left" aria-hidden="true">
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div>
-    </div>
+<section id="publicacoes" style="background: #f3f4f7">
+<div style="max-width: 1248px; margin: 0 auto; padding: clamp(56px, 7vw, 104px) clamp(20px, 6vw, 96px)">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 40px">
+<h2 style="margin: 0; font-weight: 400; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.1; letter-spacing: -0.01em">Publicações</h2>
+<a href="/artigos/" style="font-family: 'Public Sans', sans-serif; font-size: 15px; padding: 12px 0">Todos os artigos</a>
+</div>
 
-    <!-- Curved lines - right -->
-    <div class="lines-right" aria-hidden="true">
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div>
-    </div>
+<article style="margin-top: 32px; background: #252942; color: #ffffff; padding: clamp(28px, 4.4vw, 64px); display: flex; flex-wrap: wrap; gap: 28px 64px; align-items: flex-end">
+<div style="flex: 2 1 min(460px, 100%)">
+<p style="margin: 0 0 16px; font-family: 'Public Sans', sans-serif; font-size: 15px; color: #c5c9da">Dívida ativa</p>
+<h3 style="margin: 0; font-weight: 400; font-size: clamp(29px, 3.3vw, 46px); line-height: 1.14; text-wrap: balance"><a href="/artigos/2026-07-08-transacao-tributaria.html" style="color: #ffffff; text-decoration: none">Dívida ativa da União: parcelamento, transação e defesa da empresa</a></h3>
+</div>
+<div style="flex: 1 1 280px">
+<p style="margin: 0; color: #dfe2ec">A empresa pode parcelar, negociar com desconto ou contestar a cobrança indevida. Prescrição e erros de cálculo devem ser verificados antes da adesão.</p>
+<a href="/artigos/2026-07-08-transacao-tributaria.html" style="display: inline-block; margin-top: 12px; padding: 10px 0; color: #ffffff; font-family: 'Public Sans', sans-serif; font-size: 15px">Ler o artigo</a>
+</div>
+</article>
 
-    <div class="lines-top" aria-hidden="true">
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div><div class="line-item"></div>
-      <div class="line-item"></div><div class="line-item"></div>
-    </div>
+<div style="margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px 64px">
+<div>
+<h3 style="margin: 0 0 8px; font-weight: 600; font-size: 22px">Dívida, Cadin e certidões</h3>
+<a href="/artigos/cadin-suspensao-do-registro.html" style="display: block; padding: 14px 0; border-top: 1px solid #c3c7d3; text-decoration: none; line-height: 1.35">Cadin: suspensão do registro e regularização da empresa</a>
+<a href="/artigos/certidao-negativa-recusada.html" style="display: block; padding: 14px 0; border-top: 1px solid #c3c7d3; text-decoration: none; line-height: 1.35">Certidão negativa recusada: causas e liberação para a empresa</a>
+<a href="/artigos/2026-07-08-execucao-fiscal-bloqueio-contas.html" style="display: block; padding: 14px 0; border-top: 1px solid #c3c7d3; text-decoration: none; line-height: 1.35">Execução fiscal e bloqueio de contas da empresa</a>
+</div>
+<div>
+<h3 style="margin: 0 0 8px; font-weight: 600; font-size: 22px">Autuações</h3>
+<a href="/artigos/omissao-de-receita-e-sonegacao-fiscal.html" style="display: block; padding: 14px 0; border-top: 1px solid #c3c7d3; text-decoration: none; line-height: 1.35">Omissão de receita e sonegação fiscal: autuação e defesa da empresa</a>
+<a href="/artigos/2026-07-08-auto-de-infracao.html" style="display: block; padding: 14px 0; border-top: 1px solid #c3c7d3; text-decoration: none; line-height: 1.35">Auto de infração: o que muda em relação à execução fiscal</a>
+<a href="/artigos/2024-09-10-fatiamento-empresa-simples-nacional-grupo-economico.html" style="display: block; padding: 14px 0; border-top: 1px solid #c3c7d3; text-decoration: none; line-height: 1.35">Fatiamento de empresa e Simples Nacional</a>
+</div>
+<div>
+<h3 style="margin: 0 0 8px; font-weight: 600; font-size: 22px">Tributação da empresa</h3>
+<a href="/artigos/2026-07-23-reforma-tributaria-consumo-resumo-cronograma.html" style="display: block; padding: 14px 0; border-top: 1px solid #c3c7d3; text-decoration: none; line-height: 1.35">Reforma tributária do consumo: o que muda e quando</a>
+<a href="/artigos/2026-07-23-recuperacao-creditos-lucro-real-teses.html" style="display: block; padding: 14px 0; border-top: 1px solid #c3c7d3; text-decoration: none; line-height: 1.35">Recuperação de créditos tributários no Lucro Real</a>
+<a href="/artigos/2026-07-23-lei-do-bem-incentivos-pesquisa-desenvolvimento.html" style="display: block; padding: 14px 0; border-top: 1px solid #c3c7d3; text-decoration: none; line-height: 1.35">Lei do Bem: incentivos para pesquisa e desenvolvimento</a>
+</div>
+<div>
+<h3 style="margin: 0 0 8px; font-weight: 600; font-size: 22px">Zona Franca de Manaus</h3>
+<a href="/artigos/2026-07-23-pis-cofins-zona-franca-manaus-stj-tema-1239.html" style="display: block; padding: 14px 0; border-top: 1px solid #c3c7d3; text-decoration: none; line-height: 1.35">PIS e COFINS nas vendas e serviços: o Tema 1.239 do STJ</a>
+<a href="/artigos/2026-07-23-icms-zona-franca-manaus-incentivos-codam.html" style="display: block; padding: 14px 0; border-top: 1px solid #c3c7d3; text-decoration: none; line-height: 1.35">ICMS: os quatro incentivos estaduais</a>
+</div>
+</div>
+</div>
+</section>
 
-    <!-- Ticker -->
-    <div class="ticker reveal d1">
-      <div class="ticker-track">
-        <span>Autuações Fiscais</span>
-        <span>Planejamento Tributário</span>
-        <span>Recuperação de Créditos</span>
-        <span>Execução Fiscal</span>
-        <span>Zona Franca de Manaus</span>
-        <span>Tributação de Pessoas Físicas</span>
-        <span>Autuações Fiscais</span>
-        <span>Planejamento Tributário</span>
-        <span>Recuperação de Créditos</span>
-        <span>Execução Fiscal</span>
-        <span>Zona Franca de Manaus</span>
-        <span>Tributação de Pessoas Físicas</span>
-      </div>
-    </div>
+<section id="atuacao" style="max-width: 1248px; margin: 0 auto; padding: clamp(64px, 8vw, 120px) clamp(20px, 6vw, 96px)">
+<h2 style="margin: 0; font-weight: 400; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance">Atuação</h2>
+<div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 44px 64px">
+<div><h3 style="margin: 0 0 8px; font-weight: 500; font-size: 27px; line-height: 1.2">Contencioso administrativo</h3><p style="margin: 0; color: #3d4360; max-width: 52ch">Impugnações e recursos contra autuações federais, estaduais e municipais, com exame dos prazos e das provas que sustentam o lançamento. <a href="/servicos/defesa-auto-de-infracao.html">Defesa em auto de infração</a></p></div>
+<div><h3 style="margin: 0 0 8px; font-weight: 500; font-size: 27px; line-height: 1.2">Contencioso judicial</h3><p style="margin: 0; color: #3d4360; max-width: 52ch">Mandado de segurança, ação anulatória, embargos à execução e exceção de pré-executividade, da primeira instância aos tribunais superiores.</p></div>
+<div><h3 style="margin: 0 0 8px; font-weight: 500; font-size: 27px; line-height: 1.2">Dívida ativa e transação</h3><p style="margin: 0; color: #3d4360; max-width: 52ch">Negociação com a PGFN, revisão da capacidade de pagamento, protesto, Cadin e certidões de regularidade.</p></div>
+<div><h3 style="margin: 0 0 8px; font-weight: 500; font-size: 27px; line-height: 1.2">Consultivo e planejamento</h3><p style="margin: 0; color: #3d4360; max-width: 52ch">Escolha do regime de tributação e estruturação de operações, dentro da legislação vigente e com registro dos fundamentos.</p></div>
+<div><h3 style="margin: 0 0 8px; font-weight: 500; font-size: 27px; line-height: 1.2">Recuperação de tributos</h3><p style="margin: 0; color: #3d4360; max-width: 52ch">Revisão dos recolhimentos para identificar pagamentos indevidos e definir a via de restituição ou compensação. <a href="/servicos/recuperacao-pis-cofins-monofasico.html">PIS e COFINS monofásicos</a></p></div>
+<div><h3 style="margin: 0 0 8px; font-weight: 500; font-size: 27px; line-height: 1.2">Reforma tributária</h3><p style="margin: 0; color: #3d4360; max-width: 52ch">Efeitos da CBS e do IBS sobre contratos, preços e créditos da empresa durante o período de transição.</p></div>
+<div><h3 style="margin: 0 0 8px; font-weight: 500; font-size: 27px; line-height: 1.2">Incentivos fiscais e Zona Franca de Manaus</h3><p style="margin: 0; color: #3d4360; max-width: 52ch">Incentivos federais e estaduais, para empresas instaladas na região e para fornecedores de outros estados que vendem para Manaus. <a href="/servicos/incentivos-zona-franca-de-manaus.html">Incentivos da Zona Franca</a></p></div>
+<div><h3 style="margin: 0 0 8px; font-weight: 500; font-size: 27px; line-height: 1.2">Sócios e patrimônio</h3><p style="margin: 0; color: #3d4360; max-width: 52ch">Responsabilidade tributária de sócios e administradores, sucessão e tributação do patrimônio.</p></div>
+</div>
+</section>
 
-    <h1 class="reveal d2">
-      Você sabe qual é o seu risco tributário?
-    </h1>
+<section id="departamentos" style="background: #d9dde7">
+<div style="max-width: 1248px; margin: 0 auto; padding: clamp(64px, 7vw, 104px) clamp(20px, 6vw, 96px); display: flex; flex-wrap: wrap; gap: 40px 96px">
+<div style="flex: 1 1 380px">
+<h2 style="margin: 0; font-weight: 400; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance">Para departamentos jurídicos, fiscais e contábeis</h2>
+<p style="margin: 24px 0 0; max-width: 44ch; color: #333956">Apoio técnico a quem já acompanha a rotina da empresa e precisa de um tributarista para uma questão determinada.</p>
+</div>
+<div style="flex: 1 1 440px">
+<div style="border-top: 1px solid #8d93ad; padding: 20px 0"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 25px; line-height: 1.25">Pareceres e notas técnicas</h3><p style="margin: 0; color: #333956">Posição fundamentada sobre uma operação, um regime ou uma mudança de norma.</p></div>
+<div style="border-top: 1px solid #8d93ad; padding: 20px 0"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 25px; line-height: 1.25">Segunda análise</h3><p style="margin: 0; color: #333956">Exame de auto de infração, de tese ou de processo em curso, com avaliação dos riscos.</p></div>
+<div style="border-top: 1px solid #8d93ad; border-bottom: 1px solid #8d93ad; padding: 20px 0"><h3 style="margin: 0 0 4px; font-weight: 500; font-size: 25px; line-height: 1.25">Condução do contencioso</h3><p style="margin: 0; color: #333956">Defesa administrativa e judicial em conjunto com a equipe interna ou com o contador.</p></div>
+</div>
+</div>
+</section>
 
-    <p class="sub reveal d3">
-      Defesa de autuações fiscais, planejamento tributário e recuperação de créditos tributários. Atuação em todo o Brasil, com conhecimento aprofundado dos incentivos da Zona Franca de Manaus.
-    </p>
+<section id="escritorio">
+<div style="max-width: 1248px; margin: 0 auto; padding: clamp(64px, 8vw, 120px) clamp(20px, 6vw, 96px); display: flex; flex-wrap: wrap; gap: 48px 96px">
+<div style="flex: 3 1 460px">
+<h2 style="margin: 0; font-weight: 400; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance">Condução técnica do início ao fim.</h2>
+<p style="margin: 28px 0 0; max-width: 58ch; font-size: 21px; color: #3d4360">Todo trabalho começa pela leitura dos documentos: o auto, a certidão de dívida, as declarações e o histórico fiscal. Só depois se define a tese, a partir dos fatos e da jurisprudência aplicável, com os riscos de cada caminho expostos antes da decisão.</p>
+<p style="margin: 18px 0 0; max-width: 58ch; font-size: 21px; color: #3d4360">A GAT tem presença nacional. O processo eletrônico e as reuniões por vídeo permitem conduzir casos em qualquer estado, a partir de Manaus.</p>
+</div>
+<div style="flex: 1 1 280px; border-top: 1px solid #252942; padding-top: 20px">
+<h3 style="margin: 0; font-weight: 500; font-size: 27px; line-height: 1.2">Raphael da Silva Gonçalves</h3>
+<p style="margin: 8px 0 0; color: #3d4360">Advogado, OAB/AM 18.561</p>
+<p style="margin: 8px 0 0; color: #3d4360">Pós-graduação em Direito Tributário pela PUC-RS, em curso</p>
+</div>
+</div>
+</section>
 
-    <div class="cta-row reveal d4">
-      <a class="btn-primary" href="https://wa.me/5592981267195?text=Ol%C3%A1%2C%20gostaria%20de%20iniciar%20um%20diagn%C3%B3stico%20tribut%C3%A1rio." target="_blank" rel="noopener noreferrer">Iniciar diagnóstico</a>
+<section id="contato" style="background: #252942; color: #ffffff">
+<div style="max-width: 1248px; margin: 0 auto; padding: clamp(64px, 7vw, 104px) clamp(20px, 6vw, 96px); display: flex; flex-wrap: wrap; gap: 48px 96px">
+<div style="flex: 1 1 380px">
+<h2 style="margin: 0; font-weight: 400; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.1">Contato</h2>
+<p style="margin: 20px 0 0; max-width: 40ch; color: #dfe2ec">Para o primeiro exame, informe o assunto e, se houver, a data em que a notificação foi recebida.</p>
+<div style="margin-top: 24px; display: flex; flex-direction: column; align-items: flex-start">
+<a href="mailto:raphael@gat.adv.br" style="color: #ffffff; font-size: 26px; padding: 8px 0">raphael@gat.adv.br</a>
+<a href="https://wa.me/5592981267195" style="color: #ffffff; font-size: 26px; padding: 8px 0">(92) 98126-7195</a>
+</div>
+<p style="margin: 20px 0 0; color: #dfe2ec">Manaus, Amazonas<br>Atendimento em todo o Brasil</p>
+</div>
+<form id="contactForm" style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 20px; font-family: 'Public Sans', sans-serif; font-size: 15px">
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="nome">Nome e empresa</label><input id="nome" name="nome" required type="text" autocomplete="name" style="height: 50px; box-sizing: border-box; width: 100%; border: 1px solid #8d93ad; border-radius: 0; background: #252942; color: #ffffff; padding: 0 14px; font: inherit; font-size: 16px"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="retorno">Telefone ou e-mail</label><input id="retorno" name="retorno" required type="text" style="height: 50px; box-sizing: border-box; width: 100%; border: 1px solid #8d93ad; border-radius: 0; background: #252942; color: #ffffff; padding: 0 14px; font: inherit; font-size: 16px"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="assunto">Assunto</label><textarea id="assunto" name="mensagem" required rows="4" style="box-sizing: border-box; width: 100%; border: 1px solid #8d93ad; border-radius: 0; background: #252942; color: #ffffff; padding: 12px 14px; font: inherit; font-size: 16px; resize: vertical"></textarea></div>
+<button type="submit" id="btnEnviar" style="align-self: flex-start; border: 0; border-radius: 0; background: #ffffff; color: #252942; font: inherit; font-size: 16px; font-weight: 500; padding: 16px 28px; cursor: pointer">Enviar mensagem</button>
+<p id="formFeedback" role="status" style="margin: 0; min-height: 1.5em"></p>
+</form>
+</div>
+</section>
+</main>
 
-      <a class="btn-book" href="https://wa.me/5592981267195?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20GAT." target="_blank" rel="noopener noreferrer">
-        <span class="avatar-placeholder">R</span>
-        <div class="texts">
-          <span class="primary">Falar pelo WhatsApp</span>
-          <span class="secondary">
-            <span class="dot"></span>
-            Resposta em até 24h
-          </span>
-        </div>
-      </a>
-    </div>
-
-    <div class="hero-blur"></div>
-  </section>
-
-  <!-- ============================================================
-       ABORDAGEM
-       ============================================================ -->
-  <section class="section" id="abordagem">
-    <div class="label inview">Abordagem</div>
-    <h2 class="inview">Primeiro o diagnóstico. Depois, a estratégia.</h2>
-
-    <div class="abordagem-layout">
-      <div class="abordagem-texto">
-        <p class="desc inview" style="margin-bottom: 24px; max-width: 100%;">
-          Um caso tributário complexo exige duas coisas ao mesmo tempo: estrutura suficiente para sustentar a demanda e continuidade suficiente para não perder o contexto pelo caminho. Na GAT, as duas acontecem juntas. A equipe responsável pelo diagnóstico é a mesma que conduz a estratégia e permanece até o encerramento do caso — com o suporte técnico necessário para acompanhar operações de médio e grande porte, sem repasses no meio do caminho.
-        </p>
-
-        <div class="grid-3" style="margin-top: 0;">
-          <div class="card inview">
-            <div class="tag">I</div>
-            <h3>Diagnóstico</h3>
-            <p>Antes de qualquer tese, uma imersão real nos documentos, no histórico fiscal e no contexto operacional do seu caso.</p>
-          </div>
-          <div class="card inview dl1">
-            <div class="tag">II</div>
-            <h3>Estratégia</h3>
-            <p>Construída a partir dos fatos do seu caso e da jurisprudência aplicável — nunca de um modelo genérico replicado de outro cliente.</p>
-          </div>
-          <div class="card inview dl2">
-            <div class="tag">III</div>
-            <h3>Comunicação</h3>
-            <p>Cada decisão explicada em linguagem clara, para que você entenda as opções antes de escolher um caminho — não depois.</p>
-          </div>
-          <div class="card inview dl3">
-            <div class="tag">IV</div>
-            <h3>Continuidade</h3>
-            <p>A mesma equipe responsável assina o caso do diagnóstico ao encerramento, com a estrutura necessária para sustentar demandas de qualquer porte.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- IMAGEM DO PRÉDIO CLÁSSICO -->
-      <img
-        src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3"
-        alt="Fachada clássica de um edifício corporativo"
-        class="abordagem-imagem inview dl1"
-        loading="lazy"
-        onerror="this.style.display='none'"
-      />
-    </div>
-  </section>
-
-  <!-- ============================================================
-       ÁREAS DE ATUAÇÃO
-       ============================================================ -->
-  <section class="section" id="areas" style="background:var(--bg-card);border-radius:24px;padding:80px 36px;">
-    <div class="label inview">Áreas de atuação</div>
-    <h2 class="inview">Cada situação tributária pede uma resposta diferente.</h2>
-    <p class="desc inview">De uma autuação recém-recebida a um planejamento para os próximos anos, cada uma das frentes abaixo responde a um momento diferente da vida fiscal de uma empresa ou de uma pessoa física.</p>
-
-    <div class="grid-3">
-      <div class="card inview" style="background:var(--bg);">
-        <div class="tag">Defesa</div>
-        <h3>Autuações Fiscais</h3>
-        <p>Defesa administrativa e judicial de autuações da Receita Federal e da SEFAZ-AM, com atenção aos prazos e às provas que sustentam o caso.</p>
-        <a class="card-link" href="/servicos/defesa-auto-de-infracao.html">Recebeu um auto de infração? →</a>
-      </div>
-      <div class="card inview dl1" style="background:var(--bg);">
-        <div class="tag">Estratégia</div>
-        <h3>Planejamento Tributário</h3>
-        <p>Revisão de regime tributário, modelagem de operações e identificação de oportunidades legítimas de economia fiscal dentro da legislação vigente.</p>
-      </div>
-      <div class="card inview dl2" style="background:var(--bg);">
-        <div class="tag">Recuperação</div>
-        <h3>Créditos Tributários</h3>
-        <p>Análise sistemática dos recolhimentos dos últimos anos para identificar pagamentos indevidos ou a maior, com potencial de recuperação ou compensação.</p>
-        <a class="card-link" href="/servicos/recuperacao-pis-cofins-monofasico.html">PIS/COFINS monofásico no Simples →</a>
-      </div>
-      <div class="card inview" style="background:var(--bg);">
-        <div class="tag">Execução</div>
-        <h3>Execução Fiscal</h3>
-        <p>Atuação em execuções fiscais, com foco em exceções de pré-executividade e embargos.</p>
-      </div>
-      <div class="card inview dl1" style="background:var(--bg);">
-        <div class="tag">Incentivos</div>
-        <h3>Zona Franca de Manaus</h3>
-        <p>Suporte para adequação ao Processo Produtivo Básico (PPB), aprovação de projetos na SUFRAMA e prevenção de perda de incentivos fiscais da ZFM.</p>
-        <a class="card-link" href="/servicos/incentivos-zona-franca-de-manaus.html">Incentivos da Zona Franca →</a>
-      </div>
-      <div class="card inview dl2" style="background:var(--bg);">
-        <div class="tag">Pessoa Física</div>
-        <h3>Tributação de Pessoas Físicas</h3>
-        <p>Planejamento sucessório e revisão da tributação de pessoas físicas com patrimônio ou renda variável — com discrição e antecedência.</p>
-        <a class="card-link" href="/servicos/isencao-ir-doenca-grave.html">Isenção de IR por doença grave →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       ARTIGOS
-       ============================================================ -->
-  <section class="section" id="artigos">
-    <div class="label inview">Publicações</div>
-    <h2 class="inview">Para entender antes de decidir.</h2>
-    <p class="desc inview">Artigos sobre autuações fiscais, planejamento tributário e incentivos da Zona Franca de Manaus — escritos para ajudar você a entender o problema, não para vender um serviço.</p>
-
-    <div class="article-list" id="articleList">
-      <p style="color:var(--muted);text-align:center;padding:40px;">Carregando artigos...</p>
-    </div>
-
-    <div style="margin-top:32px;text-align:center;">
-      <a href="/artigos/" class="btn-primary" style="display:inline-block;text-decoration:none;">Ver todos os artigos</a>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       CONTATO
-       ============================================================ -->
-  <section class="section" id="contato" style="background:var(--bg-card);border-radius:24px;padding:80px 36px;">
-    <div class="label inview">Fale conosco</div>
-    <h2 class="inview">A conversa começa aqui.</h2>
-    <p class="desc inview">Autuação recebida. Operação em revisão. Planejamento a definir. Uma conversa já ajuda a entender os próximos passos.</p>
-
-    <div class="contact-grid inview">
-      <div class="info">
-        <h3>Raphael da Silva Gonçalves</h3>
-        <div class="oab">OAB/AM 18.561</div>
-        <div class="phone">(92) 98126-7195</div>
-        <p style="margin-top:4px;font-size:15px;color:var(--muted);">
-          <a href="mailto:raphael@gat.adv.br" style="color:var(--text-body);">raphael@gat.adv.br</a>
-        </p>
-        <p style="margin-top:12px;font-size:14px;color:var(--muted);">Atendimento em todo o Brasil</p>
-      </div>
-
-      <form class="form" id="contactForm">
-        <div class="row">
-          <div>
-            <label for="f-nome" class="sr-only">Seu nome</label>
-            <input id="f-nome" type="text" name="nome" placeholder="Seu nome" autocomplete="name" required />
-          </div>
-          <div>
-            <label for="f-email" class="sr-only">E-mail</label>
-            <input id="f-email" type="email" name="email" placeholder="E-mail" autocomplete="email" required />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <label for="f-telefone" class="sr-only">Telefone</label>
-            <input id="f-telefone" type="tel" name="telefone" placeholder="Telefone" autocomplete="tel" />
-          </div>
-          <div>
-            <label for="f-empresa" class="sr-only">Empresa</label>
-            <input id="f-empresa" type="text" name="empresa" placeholder="Empresa" autocomplete="organization" />
-          </div>
-        </div>
-        <label for="f-assunto" class="sr-only">Assunto</label>
-        <input id="f-assunto" type="text" name="assunto" placeholder="Assunto" required style="margin-bottom:12px" />
-        <label for="f-mensagem" class="sr-only">Mensagem</label>
-        <textarea id="f-mensagem" name="mensagem" placeholder="Descreva brevemente sua situação (opcional)" rows="4"></textarea>
-        <button type="submit" class="btn-primary" id="btnEnviar">Enviar mensagem</button>
-        <p id="formFeedback" style="display:none;margin-top:12px;font-size:14px;font-weight:500;"></p>
-      </form>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       FOOTER
-       ============================================================ -->
-  <footer class="footer">
-    <div>
-      GAT · Gonçalves Advocacia Tributária<br>
-      <span style="font-size:13px;color:var(--muted);">© 2026 · Todos os direitos reservados</span>
-    </div>
-    <div style="display:flex;gap:24px;flex-wrap:wrap;">
-      <a href="#abordagem">Abordagem</a>
-      <a href="#areas">Áreas</a>
-      <a href="#artigos">Artigos</a>
-      <a href="#contato">Contato</a>
-      <a href="https://wa.me/5592981267195" target="_blank" rel="noopener noreferrer">(92) 98126-7195</a>
-      <a href="mailto:raphael@gat.adv.br">raphael@gat.adv.br</a>
-      <a href="https://www.tiktok.com/@gat.advocacia" target="_blank" rel="noopener noreferrer">TikTok</a>
-      <a href="/privacidade.html">Privacidade</a>
-      <a href="#" data-cookie-prefs>Cookies</a>
-    </div>
-  </footer>
-
-  <!-- ============================================================
-       SCRIPTS
-       ============================================================ -->
-  <script>
-    // ============================================================
-    // DRAWER
-    // ============================================================
-    const menuBtn = document.getElementById('menuBtn');
-    const drawer = document.getElementById('drawer');
-    let drawerOpen = false;
-
-    menuBtn.addEventListener('click', function() {
-      drawerOpen = !drawerOpen;
-      drawer.classList.toggle('open', drawerOpen);
-      menuBtn.setAttribute('aria-expanded', String(drawerOpen));
-      this.innerHTML = drawerOpen ?
-        'Fechar <svg viewBox="0 0 24 24" style="transform:rotate(180deg)" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>' :
-        'Menu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>';
-    });
-
-    drawer.querySelectorAll('a').forEach(function(link) {
-      link.addEventListener('click', function() {
-        drawer.classList.remove('open');
-        drawerOpen = false;
-        menuBtn.setAttribute('aria-expanded', 'false');
-        menuBtn.innerHTML = 'Menu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>';
-      });
-    });
-
-    // ============================================================
-    // NAVBAR — estado ao rolar
-    // ============================================================
-    const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', function() {
-      navbar.classList.toggle('scrolled', window.scrollY > 10);
-    }, { passive: true });
-
-    // ============================================================
-    // MOTION — reveals de scroll (IntersectionObserver)
-    // ============================================================
-    (function() {
-      if (!('IntersectionObserver' in window)) {
-        document.querySelectorAll('.inview').forEach(function(el) { el.classList.add('is-visible'); });
-        return;
-      }
-      var io = new IntersectionObserver(function(entries) {
-        entries.forEach(function(e) {
-          if (e.isIntersecting) {
-            e.target.classList.add('is-visible');
-            io.unobserve(e.target);
-          }
-        });
-      }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
-      document.querySelectorAll('.inview').forEach(function(el) { io.observe(el); });
-    })();
-
-    // ============================================================
-    // MOTION — spotlight que segue o mouse nos cards
-    // ============================================================
-    document.querySelectorAll('.grid-3 .card').forEach(function(card) {
-      card.addEventListener('pointermove', function(e) {
-        var r = card.getBoundingClientRect();
-        card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-        card.style.setProperty('--my', (e.clientY - r.top) + 'px');
-      });
-    });
-
-    // ============================================================
-    // ARTIGOS — carregar do index.json
-    // ============================================================
-    const articleList = document.getElementById('articleList');
-
-    function renderArticles(data) {
-      if (!data || data.length === 0) {
-        articleList.innerHTML = '<p style="color:var(--muted);text-align:center;padding:40px;">Nenhum artigo publicado ainda.</p>';
-        return;
-      }
-
-      let html = '';
-      data.slice(0, 5).forEach(function(a) {
-        const dateStr = a.date ? new Date(a.date).toLocaleDateString('pt-BR', { year: 'numeric', month: 'short' }) : '';
-        const link = '/artigos/' + a.slug + '.html';
-        html += `
-          <a class="article-row" href="${link}">
-            <div>
-              <div class="meta"><span class="tag">${a.tag}</span><span>${dateStr}</span></div>
-              <h4>${a.title}</h4>
-            </div>
-            <span class="arrow">→</span>
-          </a>
-        `;
-      });
-      articleList.innerHTML = html;
-    }
-
-    fetch('articles/index.json')
-      .then(response => {
-        if (!response.ok) throw new Error('Arquivo index.json não encontrado.');
-        return response.json();
-      })
-      .then(data => renderArticles(data))
-      .catch(function(err) {
-        console.warn('Erro ao carregar artigos:', err);
-        articleList.innerHTML = `
-          <p style="color:var(--muted);text-align:center;padding:40px;">
-            Erro ao carregar artigos. Certifique-se de que o build foi executado.
-          </p>
-        `;
-      });
-
-    // ============================================================
-    // CONTACT FORM — Formspree
-    // ============================================================
-    document.getElementById('contactForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      var form = this;
-      var btn = document.getElementById('btnEnviar');
-      var feedback = document.getElementById('formFeedback');
-      btn.disabled = true;
-      btn.textContent = 'Enviando…';
-      fetch('https://formspree.io/f/xeeykngl', {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      }).then(function(r) {
-        if (r.ok) {
-          feedback.style.display = 'block';
-          feedback.style.color = 'var(--green)';
-          feedback.textContent = '✓ Mensagem enviada. Retornaremos em breve.';
-          form.reset();
-        } else {
-          throw new Error('erro');
-        }
-      }).catch(function() {
-        feedback.style.display = 'block';
-        feedback.style.color = '#e05c5c';
-        feedback.textContent = 'Erro ao enviar. Tente pelo WhatsApp.';
-      }).finally(function() {
-        btn.disabled = false;
-        btn.textContent = 'Enviar mensagem';
-      });
-    });
-  </script>
-
+<footer style="max-width: 1248px; margin: 0 auto; padding: 32px clamp(20px, 6vw, 96px) 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 40px; font-family: 'Public Sans', sans-serif; font-size: 14px; color: #565c73">
+<span>© 2026 GAT, Gonçalves Advocacia Tributária</span>
+<span>Conteúdo informativo, nos termos do Provimento nº 205/2021 da OAB.</span>
+<span style="display: flex; gap: 20px"><a href="/privacidade.html" style="color: #565c73">Privacidade</a><a href="#" data-cookie-prefs style="color: #565c73">Cookies</a></span>
+</footer>
+</div>
+<script src="/gat-cenas.js" defer></script>
+<script>
+document.getElementById('contactForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=this,b=document.getElementById('btnEnviar'),m=document.getElementById('formFeedback');
+  b.disabled=true;b.textContent='Enviando';m.textContent='';
+  fetch('https://formspree.io/f/xeeykngl',{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}})
+    .then(function(r){if(!r.ok)throw 0;m.textContent='Mensagem enviada. Retornaremos em breve.';f.reset();})
+    .catch(function(){m.textContent='A mensagem não foi enviada. Tente pelo WhatsApp: (92) 98126-7195.';})
+    .finally(function(){b.disabled=false;b.textContent='Enviar mensagem';});
+});
+</script>
 </body>
 </html>

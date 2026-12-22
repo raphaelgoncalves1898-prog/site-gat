@@ -38,18 +38,15 @@
   }
 
   var CSS =
-    '.gat-cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:200;max-width:560px;margin:0 auto;' +
-    'background:#1E1E1E;border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px 20px;' +
-    'box-shadow:0 12px 30px rgba(0,0,0,.6);font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;' +
-    'color:#C0C0C5;font-size:14px;line-height:1.55}' +
-    '.gat-cookie p{margin:0 0 14px}' +
-    '.gat-cookie a{color:#F5F5F7;text-decoration:underline;text-underline-offset:3px}' +
+    '.gat-cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:200;max-width:520px;margin:0 0 0 auto;' +
+    'background:#fff;border:1px solid #252942;padding:16px 18px;font-family:"Public Sans",-apple-system,sans-serif;' +
+    'color:#3d4360;font-size:14px;line-height:1.5}' +
+    '.gat-cookie p{margin:0 0 12px}' +
+    '.gat-cookie a{color:#252942;text-underline-offset:3px}' +
     '.gat-cookie .acts{display:flex;gap:10px;flex-wrap:wrap}' +
-    '.gat-cookie button{height:40px;padding:0 20px;border-radius:100px;font:inherit;font-weight:600;cursor:pointer;' +
-    'border:1px solid rgba(255,255,255,.15);transition:all .3s ease}' +
-    '.gat-cookie .ok{background:#F5F5F7;color:#121212;border-color:#F5F5F7}' +
-    '.gat-cookie .no{background:transparent;color:#C0C0C5}' +
-    '.gat-cookie button:hover{transform:translateY(-1px)}';
+    '.gat-cookie button{height:44px;padding:0 20px;border-radius:0;font:inherit;font-weight:500;cursor:pointer;border:1px solid #252942}' +
+    '.gat-cookie .ok{background:#252942;color:#fff}' +
+    '.gat-cookie .no{background:#fff;color:#252942}';
 
   function showBanner() {
     if (document.querySelector('.gat-cookie')) return;
