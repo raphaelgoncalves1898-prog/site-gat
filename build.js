@@ -165,7 +165,7 @@ fs.writeFileSync(path.join(SRC, 'index.json'), JSON.stringify(index, null, 2));
    Listagem /artigos/
    ============================================================ */
 fs.writeFileSync(path.join(OUT, 'index.html'), shell({
-  title: 'Publicações sobre direito tributário para empresas | GAT',
+  title: 'Publicações sobre direito tributário | GAT',
   description: 'Artigos sobre dívida ativa, execução fiscal, Cadin, certidões, autuações, incentivos fiscais e Zona Franca de Manaus, por Raphael da Silva Gonçalves (OAB/AM 18.561).',
   url: `${SITE_URL}/artigos/`,
   main: `<div class="capa"><div class="wrap"><h1>Publicações</h1><p class="lead">Dívida ativa, execução fiscal, certidões, autuações, incentivos e tributação da empresa.</p></div></div>
