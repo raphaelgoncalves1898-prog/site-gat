@@ -1,6 +1,9 @@
 ---
 title: "ICMS na Zona Franca de Manaus: os Quatro Incentivos Estaduais e Quem Aprova Cada Um"
 excerpt: "O incentivo de ICMS da Zona Franca de Manaus não é um benefício só — são quatro, com regras e condições de aprovação próprias. Entenda cada um e por que tratá-los como um único desconto pode deixar benefício na mesa."
+resumo: "O Amazonas concede quatro incentivos de ICMS às indústrias da Zona Franca de Manaus: crédito estímulo, diferimento, isenção sobre máquinas e equipamentos e redução da base de cálculo na importação. Cada um tem regras próprias e depende de projeto aprovado pelo CODAM. A aprovação federal, na Suframa, não substitui a estadual."
+chamada: "A sua empresa tem ou pretende ter incentivo de ICMS no Amazonas?"
+whatsapp: "Gostaria de tratar dos incentivos de ICMS da Zona Franca de Manaus."
 tag: "Zona Franca de Manaus"
 date: 2026-07-23
 ---

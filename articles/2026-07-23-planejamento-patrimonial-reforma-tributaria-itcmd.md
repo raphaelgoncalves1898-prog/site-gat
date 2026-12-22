@@ -1,6 +1,9 @@
 ---
 title: "Planejamento Patrimonial diante da Reforma Tributária: Antecipar ou Planejar Melhor?"
 excerpt: "A expectativa de aumento do ITCMD tem levado famílias a antecipar doações e constituir holdings às pressas — muitas vezes sem avaliar se essa é a estrutura certa para o patrimônio delas."
+resumo: "A reforma tributária tornou obrigatória a cobrança progressiva do ITCMD, o imposto sobre herança e doação, mas cada estado precisa adaptar a própria lei. Doar bens ou criar uma holding às pressas pode custar mais do que o imposto evitado. A escolha depende do patrimônio, da família e da empresa envolvida."
+chamada: "A sucessão do seu patrimônio ou da sua empresa ainda não foi definida?"
+whatsapp: "Gostaria de tratar de planejamento patrimonial e sucessório."
 tag: "Tributação de Pessoas Físicas"
 date: 2026-07-23
 ---

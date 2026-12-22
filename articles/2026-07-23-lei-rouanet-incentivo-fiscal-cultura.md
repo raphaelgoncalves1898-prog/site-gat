@@ -1,6 +1,9 @@
 ---
 title: "Lei Rouanet: as Vantagens de Usar o Incentivo Fiscal à Cultura"
 excerpt: "A Lei Rouanet permite que empresas do Lucro Real e pessoas físicas na declaração completa direcionem parte do Imposto de Renda já devido para um projeto cultural aprovado — não é gasto adicional, é escolha sobre o destino de um imposto que já seria pago."
+resumo: "A empresa do Lucro Real pode destinar até 4% do Imposto de Renda devido a projetos culturais aprovados pelo Ministério da Cultura. Nos projetos do art. 18 da Lei Rouanet, a dedução é de 100% do valor investido, dentro desse limite. Empresas do Simples Nacional e do Lucro Presumido não podem usar o incentivo."
+chamada: "A sua empresa avalia um patrocínio cultural?"
+whatsapp: "Gostaria de tratar do uso da Lei Rouanet pela minha empresa."
 tag: "Planejamento Tributário"
 date: 2026-07-23
 ---

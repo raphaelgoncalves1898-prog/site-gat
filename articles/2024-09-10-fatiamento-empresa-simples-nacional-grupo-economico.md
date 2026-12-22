@@ -1,6 +1,9 @@
 ---
 title: "Fatiamento de Empresa e Simples Nacional: quando dividir o negócio vira crime tributário"
 excerpt: "Empresários que dividem artificialmente o negócio entre vários CNPJs para permanecer no Simples Nacional arriscam exclusão retroativa, cobrança integral de tributos, multa de 150% — e, em casos de dolo, representação criminal."
+resumo: "Dividir o mesmo negócio entre vários CNPJs para permanecer no Simples Nacional pode levar à exclusão retroativa do regime, à cobrança dos tributos dos anos anteriores e a multa agravada por fraude. Ter mais de uma empresa na família não é irregular quando cada uma tem gestão, clientes e operação próprios. A exclusão e a cobrança podem ser contestadas na esfera administrativa e na Justiça."
+chamada: "A sua empresa foi excluída do Simples ou recebeu questionamento sobre grupo econômico?"
+whatsapp: "Gostaria de tratar de exclusão do Simples Nacional ou grupo econômico."
 tag: "Simples Nacional"
 date: 2024-09-10
 ---

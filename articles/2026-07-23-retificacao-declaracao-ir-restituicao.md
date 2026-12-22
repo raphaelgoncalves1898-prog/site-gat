@@ -1,6 +1,9 @@
 ---
 title: "Como Retificar a Declaração de Imposto de Renda e Pedir Restituição"
 excerpt: "Errar na declaração de Imposto de Renda tem conserto — mas o conserto tem prazo, tem efeito sobre a restituição e, em alguns casos, deixa de ser uma opção disponível."
+resumo: "A declaração de Imposto de Renda pode ser corrigida em até cinco anos, desde que a Receita Federal não tenha iniciado fiscalização sobre ela. Se a correção aumenta o imposto, a diferença vem com juros e multa. Casos com bens no exterior, ganho de capital ou notificação já recebida pedem análise antes do envio."
+chamada: "A sua declaração tem erro ou já gerou notificação?"
+whatsapp: "Gostaria de tratar da retificação da minha declaração de Imposto de Renda."
 tag: "Tributação de Pessoas Físicas"
 date: 2026-07-23
 ---

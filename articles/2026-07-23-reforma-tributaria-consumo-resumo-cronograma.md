@@ -1,6 +1,9 @@
 ---
 title: "Reforma Tributária do Consumo: um Resumo Geral do que Muda e Quando"
 excerpt: "A partir de 2026, cinco tributos brasileiros (PIS, Cofins, IPI, ICMS, ISS) começam a ser substituídos por três (CBS, IBS, Imposto Seletivo) — uma transição que dura quase oito anos, com regras diferentes em cada fase."
+resumo: "A reforma tributária substitui PIS, Cofins, ICMS e ISS pela CBS e pelo IBS, em uma transição que vai até 2033. O início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo passou de janeiro para 1º de março de 2027, por acordo homologado no STF em dezembro de 2026. A mudança afeta preços, contratos e créditos da empresa."
+chamada: "A sua empresa já avaliou os efeitos da reforma?"
+whatsapp: "Gostaria de tratar dos efeitos da reforma tributária na minha empresa."
 tag: "Reforma Tributária"
 date: 2026-07-23
 ---

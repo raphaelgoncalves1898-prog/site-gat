@@ -1,6 +1,9 @@
 ---
 title: "Isenção de Imposto de Renda para Doença Grave: Quem Tem Direito e Como Pedir"
 excerpt: "Aposentados, pensionistas e reformados diagnosticados com doença grave têm direito a parar de pagar Imposto de Renda sobre os proventos — e podem recuperar o que pagaram a mais nos últimos anos."
+resumo: "Aposentados, pensionistas e militares reformados com uma das doenças graves previstas em lei têm direito à isenção do Imposto de Renda sobre esses rendimentos. O imposto pago a mais nos últimos cinco anos pode ser recuperado. Se o pedido é negado, o direito pode ser reconhecido na Justiça."
+chamada: "O imposto continua sendo descontado apesar do diagnóstico?"
+whatsapp: "Gostaria de tratar da isenção de Imposto de Renda por doença grave."
 tag: "Tributação de Pessoas Físicas"
 date: 2026-07-23
 faq:

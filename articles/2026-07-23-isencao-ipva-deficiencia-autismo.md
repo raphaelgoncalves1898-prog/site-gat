@@ -1,6 +1,9 @@
 ---
 title: "Isenção de IPVA para Autistas e Pessoas com Deficiência: Quem Tem Direito"
 excerpt: "Quem é responsável legal por uma pessoa com deficiência ou autismo (TEA) tem direito a isenção de IPVA na maioria dos estados brasileiros. Entenda quem pode pedir e o que costuma ser exigido."
+resumo: "A pessoa com deficiência ou autismo, ou o seu responsável legal, pode ter direito à isenção de IPVA de um veículo. Cada estado define os documentos, os prazos e as condições. Se o pedido é negado de forma indevida, a decisão pode ser contestada na Secretaria da Fazenda ou na Justiça."
+chamada: "O pedido de isenção de IPVA foi negado?"
+whatsapp: "Gostaria de tratar da isenção de IPVA para pessoa com deficiência ou autismo."
 tag: "Isenções Fiscais"
 date: 2026-07-23
 ---

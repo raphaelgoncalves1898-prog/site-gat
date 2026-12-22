@@ -1,6 +1,9 @@
 ---
 title: "Lei do Bem: o que é, quem pode usar e como funcionam os incentivos para P&D"
 excerpt: "Empresas tributadas pelo Lucro Real que investem em pesquisa e desenvolvimento podem deduzir esses gastos do IRPJ e da CSLL — e, dependendo do caso, deduzir bem mais do que gastaram."
+resumo: "A empresa do Lucro Real que investe em pesquisa e desenvolvimento pode deduzir esses gastos do IRPJ e da CSLL, com dedução adicional que chega a 80% conforme o caso. É preciso ter lucro no período, regularidade fiscal e documentação técnica do projeto. A falha na documentação é a causa mais comum de perda do benefício."
+chamada: "A sua empresa investe em pesquisa e desenvolvimento?"
+whatsapp: "Gostaria de tratar da Lei do Bem."
 tag: "Planejamento Tributário"
 date: 2026-07-23
 ---

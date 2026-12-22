@@ -1,6 +1,9 @@
 ---
 title: "PIS e COFINS na Zona Franca de Manaus: o STJ Confirma a Isenção sobre Vendas e Serviços"
 excerpt: "O STJ definiu, em recurso repetitivo (Tema 1.239), que vendas de produtos e prestação de serviços dentro da Zona Franca de Manaus estão livres de PIS e COFINS — inclusive para pessoa física, com efeito vinculante em todo o país."
+resumo: "O STJ decidiu, no Tema 1.239, que não incidem PIS e COFINS sobre a venda de mercadorias nacionais e nacionalizadas e a prestação de serviços dentro da Zona Franca de Manaus, inclusive para pessoa física. A empresa que pagou essas contribuições pode pedir na Justiça o fim da cobrança e a recuperação dos últimos cinco anos."
+chamada: "A sua empresa recolhe PIS e COFINS sobre vendas ou serviços na Zona Franca?"
+whatsapp: "Gostaria de tratar de PIS e COFINS na Zona Franca de Manaus."
 tag: "Zona Franca de Manaus"
 date: 2026-07-23
 ---

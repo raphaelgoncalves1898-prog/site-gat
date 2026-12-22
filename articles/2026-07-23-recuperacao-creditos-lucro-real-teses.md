@@ -1,6 +1,9 @@
 ---
 title: "Recuperação de Créditos Tributários no Lucro Real: as Teses Mais Pacíficas e Como Elas Ajudam sua Empresa"
 excerpt: "Empresas do Lucro Real costumam pagar mais tributo do que deveriam — não por erro, mas porque parte da base de cálculo já foi declarada indevida pelos tribunais superiores. Conheça as teses mais consolidadas."
+resumo: "A empresa do Lucro Real pode recuperar tributos pagos a mais nos últimos cinco anos com base em decisões já firmadas pelo STF e pelo STJ. As principais são a exclusão do ICMS e do ICMS-ST da base do PIS e da COFINS, o fim do IRPJ e da CSLL sobre a Selic de tributos devolvidos e o conceito amplo de insumo."
+chamada: "A sua empresa já verificou o que pagou a mais?"
+whatsapp: "Gostaria de tratar da recuperação de tributos da minha empresa."
 tag: "Recuperação de Créditos"
 date: 2026-07-23
 ---

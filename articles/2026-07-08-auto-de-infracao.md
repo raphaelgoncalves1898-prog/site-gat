@@ -1,6 +1,9 @@
 ---
 title: "Auto de Infração: o que é, o que muda em relação à execução fiscal e por que o prazo importa"
 excerpt: "Receber um auto de infração não significa que as contas serão bloqueadas — isso é execução fiscal, uma etapa diferente. Entenda as fases do processo e por que o prazo é o que decide as suas opções de defesa."
+resumo: "O auto de infração ainda não bloqueia contas nem bens. A defesa apresentada no prazo suspende a cobrança enquanto o processo administrativo é julgado. Nas autuações federais, o prazo é de 20 dias úteis; nas estaduais e municipais, vale a legislação local. Sem defesa, o débito segue para a dívida ativa e a execução fiscal."
+chamada: "A sua empresa recebeu um auto de infração?"
+whatsapp: "Minha empresa recebeu um auto de infração e gostaria de tratar do assunto."
 tag: "Auto de Infração"
 date: 2026-07-08
 ---
