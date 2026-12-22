@@ -25,6 +25,10 @@
 <link rel="stylesheet" href="/gat.css"/>
 <style>
 .hero{min-height:560px}
+.ic{display:block;padding:26px 0;border-top:1px solid #4a5285;text-decoration:none;color:#fff}
+.ic h3{margin:0;font-weight:500;font-size:27px;line-height:1.2}
+.ic p{margin:8px 0 0;max-width:46ch;color:#c5c9da}
+.ic:hover{color:#fff;border-top-color:#fff}.ic:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
 /* sem WebGL2: imagem parada dos livros */
 #cena-inicio.parada{background:url(/livros.webp) right 0 center/58% auto no-repeat}
 @media(max-width:899px){#cena-inicio.parada{background:url(/livros.webp) center bottom 24px/min(100%,420px) auto no-repeat}.hero{min-height:0;justify-content:flex-start!important;padding-bottom:380px!important}}
@@ -41,10 +45,11 @@
 <span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-weight: 600; font-size: 22px; letter-spacing: 0.12em">GONÇALVES</span><span style="font-size: 15px; color: #565c73">Advocacia Tributária</span></span>
 </a>
 <nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 0 28px; font-family: 'Public Sans', sans-serif; font-size: 15px">
-<a href="#publicacoes" style="text-decoration: none; padding: 12px 0">Publicações</a>
+<a href="/escritorio/" style="text-decoration: none; padding: 12px 0">Escritório</a>
 <a href="#atuacao" style="text-decoration: none; padding: 12px 0">Atuação</a>
-<a href="#departamentos" style="text-decoration: none; padding: 12px 0">Departamentos</a>
-<a href="#escritorio" style="text-decoration: none; padding: 12px 0">Escritório</a>
+<a href="/escritorio/sustentabilidade.html" style="text-decoration: none; padding: 12px 0">Sustentabilidade</a>
+<a href="/escritorio/pro-bono.html" style="text-decoration: none; padding: 12px 0">Pro bono</a>
+<a href="#publicacoes" style="text-decoration: none; padding: 12px 0">Publicações</a>
 <a href="#contato" style="text-decoration: none; padding: 12px 0">Contato</a>
 </nav>
 </div>
@@ -106,6 +111,20 @@
 </div>
 </section>
 
+<section id="escritorio" style="background: #191c30; color: #ffffff">
+<div style="max-width: 1248px; margin: 0 auto; padding: clamp(64px, 8vw, 120px) clamp(20px, 6vw, 96px)">
+<p style="margin: 0 0 20px; font-family: 'Public Sans', sans-serif; font-size: 15px; color: #c5c9da">Institucional</p>
+<h2 style="margin: 0; max-width: 24ch; font-weight: 400; font-size: clamp(34px, 4.2vw, 58px); line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance">Um escritório dedicado ao Direito Tributário, com sede na Amazônia e atuação em todo o Brasil.</h2>
+<p style="margin: 28px 0 0; max-width: 60ch; font-size: 21px; color: #dfe2ec">Todo trabalho começa pela leitura dos documentos. Só depois se define a tese, a partir dos fatos e da jurisprudência, com os riscos de cada caminho expostos antes da decisão.</p>
+<div style="margin-top: clamp(44px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 64px">
+<a class="ic" href="/escritorio/"><h3>O escritório</h3><p>Princípios de atuação, método de trabalho e responsabilidade técnica.</p></a>
+<a class="ic" href="/escritorio/sustentabilidade.html"><h3>Amazônia e sustentabilidade</h3><p>A dimensão ambiental na orientação aos clientes e na rotina do escritório.</p></a>
+<a class="ic" href="/escritorio/pro-bono.html"><h3>Advocacia pro bono</h3><p>Atendimento gratuito a instituições sociais e a pessoas sem recursos, conforme avaliação de cada pedido.</p></a>
+<a class="ic" href="/privacidade.html"><h3>Sigilo e proteção de dados</h3><p>Sigilo profissional desde a primeira consulta e tratamento de dados conforme a LGPD.</p></a>
+</div>
+</div>
+</section>
+
 <section id="atuacao" style="max-width: 1248px; margin: 0 auto; padding: clamp(64px, 8vw, 120px) clamp(20px, 6vw, 96px)">
 <h2 style="margin: 0; font-weight: 400; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance">Atuação</h2>
 <div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 44px 64px">
@@ -134,22 +153,6 @@
 </div>
 </section>
 
-<section id="escritorio">
-<div style="max-width: 1248px; margin: 0 auto; padding: clamp(64px, 8vw, 120px) clamp(20px, 6vw, 96px); display: flex; flex-wrap: wrap; gap: 48px 96px">
-<div style="flex: 3 1 460px">
-<h2 style="margin: 0; font-weight: 400; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance">Condução técnica do início ao fim.</h2>
-<p style="margin: 28px 0 0; max-width: 58ch; font-size: 21px; color: #3d4360">Todo trabalho começa pela leitura dos documentos: o auto, a certidão de dívida, as declarações e o histórico fiscal. Só depois se define a tese, a partir dos fatos e da jurisprudência aplicável, com os riscos de cada caminho expostos antes da decisão.</p>
-<p style="margin: 18px 0 0; max-width: 58ch; font-size: 21px; color: #3d4360">A GAT tem presença nacional. O processo eletrônico e as reuniões por vídeo permitem conduzir casos em qualquer estado, a partir de Manaus.</p>
-</div>
-<div style="flex: 1 1 280px; border-top: 1px solid #252942; padding-top: 20px">
-<h3 style="margin: 0; font-weight: 500; font-size: 27px; line-height: 1.2">Raphael da Silva Gonçalves</h3>
-<p style="margin: 8px 0 0; color: #3d4360">Advogado, OAB/AM 18.561</p>
-<p style="margin: 8px 0 0; color: #3d4360">Pós-graduado em Direito Tributário pela PUCRS</p>
-<p style="margin: 8px 0 0; color: #3d4360">MBA em Gestão Tributária pela USP/Esalq</p>
-</div>
-</div>
-</section>
-
 <section id="contato" style="background: #252942; color: #ffffff">
 <div style="max-width: 1248px; margin: 0 auto; padding: clamp(64px, 7vw, 104px) clamp(20px, 6vw, 96px); display: flex; flex-wrap: wrap; gap: 48px 96px">
 <div style="flex: 1 1 380px">
@@ -173,7 +176,7 @@
 </main>
 
 <footer style="max-width: 1248px; margin: 0 auto; padding: 32px clamp(20px, 6vw, 96px) 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 40px; font-family: 'Public Sans', sans-serif; font-size: 14px; color: #565c73">
-<span>© 2026 GAT, Gonçalves Advocacia Tributária</span>
+<span>© 2026 GAT, Gonçalves Advocacia Tributária<br>Responsável: Raphael da Silva Gonçalves, OAB/AM 18.561</span>
 <span>Conteúdo informativo, nos termos do Provimento nº 205/2021 da OAB.</span>
 <span style="display: flex; gap: 20px"><a href="/privacidade.html" style="color: #565c73">Privacidade</a><a href="#" data-cookie-prefs style="color: #565c73">Cookies</a></span>
 </footer>

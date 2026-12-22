@@ -71,3 +71,7 @@ summary{cursor:pointer;padding:14px 0;font-weight:500}details p{margin:0 0 18px;
 @media(min-width:900px){.lado{position:sticky;top:32px}}
 @media(max-width:899px){.lado{display:none}.assina{display:block}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.menu{flex:1 1 220px;border-top:1px solid #252942;font-size:19px;line-height:1.35}
+.menu a{display:block;padding:13px 0;border-bottom:1px solid #d5d8e0;text-decoration:none;color:#565c73}
+.menu a[aria-current]{color:#252942;font-weight:600}.menu a:hover{color:#4a5285}
+@media(min-width:900px){.menu{position:sticky;top:32px}}

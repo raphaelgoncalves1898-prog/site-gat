@@ -9,6 +9,7 @@ Site estático publicado no Netlify em https://gat.adv.br.
 - `gat-cenas.js`: cenas 3D em WebGL2 (fileira de livros na home, livro pequeno na lateral dos artigos). Sem WebGL2, a home mostra `livros.webp`.
 - `articles/*.md` — artigos em markdown com frontmatter (`title`, `excerpt`, `tag`, `date`, opcionais `cover`, `faq`, `resumo`, `chamada`, `whatsapp`, `related` e `fontes`).
 - `services/*.md` — páginas de serviço (frontmatter: `title`, `seo_title`, `description`, `tag`, `lead`, `whatsapp`, `related`, `faq`). O número no início do arquivo define a ordem e não entra no endereço; saem em `/servicos/<slug>.html` e são linkadas nos cartões de Áreas da home.
+- `institucional/*.md`: páginas do escritório (saem em `/escritorio/`). Tom institucional, em nome do escritório. Não citar outras pessoas nem inventar equipe, setores, números ou casos.
 - `build.js` — gera `/artigos/*.html` (páginas), `/artigos/index.html` (listagem), `articles/index.json` (a home lê para listar), `sitemap.xml` e `robots.txt`. Roda no deploy do Netlify (`npm install && npm run build`).
 - `servicos/`, `artigos/`, `articles/index.json`, `sitemap.xml`, `robots.txt` são **artefatos de build** — gitignorados, nunca commitá-los.
 

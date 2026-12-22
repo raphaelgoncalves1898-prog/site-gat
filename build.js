@@ -73,7 +73,7 @@ ${head}</head>
 <body>
 <header class="topo"><div class="wrap">
 <a class="marca" href="/" aria-label="${NOME}"><span class="q"><span>GA<small>T</small></span></span><span class="n"><b>GONÇALVES</b><i>Advocacia Tributária</i></span></a>
-<nav aria-label="Principal"><a href="/">Início</a><a href="/artigos/">Publicações</a><a href="/#atuacao">Atuação</a><a href="/#contato">Contato</a></nav>
+<nav aria-label="Principal"><a href="/escritorio/">Escritório</a><a href="/#atuacao">Atuação</a><a href="/artigos/">Publicações</a><a href="/#contato">Contato</a></nav>
 </div></header>
 <main>
 ${main}
@@ -81,7 +81,7 @@ ${main}
 <footer class="pe"><div class="wrap">
 <span>© ${new Date().getFullYear()} ${NOME}</span>
 <span>Conteúdo informativo, nos termos do Provimento nº 205/2021 da OAB. Não constitui consulta sobre caso concreto nem promessa de resultado.</span>
-<nav aria-label="Rodapé"><a href="/privacidade.html">Privacidade</a><a href="#" data-cookie-prefs>Cookies</a></nav>
+<nav aria-label="Rodapé"><a href="/escritorio/">Escritório</a><a href="/escritorio/sustentabilidade.html">Sustentabilidade</a><a href="/escritorio/pro-bono.html">Pro bono</a><a href="/privacidade.html">Privacidade</a><a href="#" data-cookie-prefs>Cookies</a></nav>
 </div></footer>
 ${scripts}</body>
 </html>
@@ -222,6 +222,34 @@ ${related.length ? `<h2 class="sub">Leia também</h2>\n${links(related)}` : ''}
   }
 }
 
+/* ============================================================
+   Páginas institucionais /escritorio/*.html
+   Lê /institucional/*.md (o número define a ordem; "index" é a principal).
+   Só afirmar o que é verdadeiro: sem inventar equipe, setores, números ou casos.
+   ============================================================ */
+const INS_SRC = path.join(__dirname, 'institucional');
+const INS_OUT = path.join(__dirname, 'escritorio');
+if (!fs.existsSync(INS_OUT)) { fs.mkdirSync(INS_OUT, { recursive: true }); }
+const inst = fs.readdirSync(INS_SRC).filter(f => f.endsWith('.md')).sort().map(file => {
+  const { data, content } = matter(fs.readFileSync(path.join(INS_SRC, file), 'utf8'));
+  const slug = file.replace(/\.md$/, '').replace(/^\d+-/, '');
+  return { data, content, slug, href: slug === 'index' ? '/escritorio/' : `/escritorio/${slug}.html` };
+});
+for (const p of inst) {
+  fs.writeFileSync(path.join(INS_OUT, p.slug + '.html'), shell({
+    title: p.data.seo_title, description: p.data.description, url: SITE_URL + p.href,
+    main: `<div class="capa"><div class="wrap">
+<p class="cat">Institucional</p>
+${h1(p.data.title)}
+<p class="lead">${esc(p.data.lead)}</p>
+</div></div>
+<div class="wrap corpo">
+<nav class="menu" aria-label="Institucional">${inst.map(o => `<a href="${o.href}"${o === p ? ' aria-current="page"' : ''}>${esc(o.data.title)}</a>`).join('')}<a href="/privacidade.html">Política de Privacidade</a></nav>
+<div class="texto"><div class="md">${marked.parse(p.content)}</div></div>
+</div>`,
+  }));
+}
+
 // ---------------------------------------------------------------
 // sitemap.xml — lista todas as páginas do site para o Google
 // descobrir automaticamente artigos novos, sem indexação manual.
@@ -233,6 +261,7 @@ const sitemapUrls = [
   { loc: `${SITE_URL}/`, lastmod: today },
   { loc: `${SITE_URL}/artigos/`, lastmod: today },
   { loc: `${SITE_URL}/privacidade.html`, lastmod: today },
+  ...inst.map(p => ({ loc: SITE_URL + p.href, lastmod: today })),
   ...services.map(s => ({ loc: `${SITE_URL}/servicos/${s}.html`, lastmod: today })),
   ...index.map(a => ({
     loc: `${SITE_URL}/artigos/${a.slug}.html`,
