@@ -136,14 +136,25 @@ void main(){
   if(K>.5&&K<1.5)c=vec3(.975,.98,1.);
   if(K>1.5&&K<2.5)c=vec3(.18,.20,.335);
   if(K>3.5&&K<4.5)c=vec3(.42,.455,.63);
-  if(K>2.5&&K<3.5){ // cúpula: escamas em losangos e nervuras
-    vec2 g=vec2(T.x*32.,T.y*13.);vec2 u=vec2(g.x+g.y,g.x-g.y)*.5;vec2 e=abs(fract(u)-.5);float m=max(e.x,e.y),fw=fwidth(m);
-    float id=mod(floor(u.x)+floor(u.y)*2.,4.);
-    c=id<1.?vec3(.86,.88,.95):id<2.?vec3(.36,.40,.62):id<3.?vec3(.56,.60,.78):vec3(.29,.322,.522);
-    c=mix(c,vec3(.17,.19,.31),smoothstep(.44-fw,.44+fw,m)*.75);
-    float rb=abs(fract(T.x*8.+.5)-.5);c=mix(c,vec3(.93,.945,.985),smoothstep(.045+fwidth(T.x)*4.,.045,rb));}
-  c*=.36+.24*s+.56*d;c*=mix(.62,1.,smoothstep(.0,1.1,L.y));
-  if(K<1.5&&uH<5.6)c+=vec3(.25,.28,.42)*smoothstep(.10,.0,uH-L.y);
+  // cúpula: k 3 domo, 5 tambor, 6 vitrais (T.x = volta, T.y = altura). Claro = amarelo, médio = verde, escuro = azul
+  vec3 cl=vec3(.80,.83,.93),md=vec3(.40,.435,.64),es=vec3(.165,.185,.32);
+  if(K>2.5&&K<6.5&&abs(K-4.)>.5){
+    float u=abs(fract(T.x*8.+.5)-.5)*2.,fx=fwidth(T.x)*16.,fy=fwidth(T.y);
+    if(K<3.5){
+      c=mix(cl,md,smoothstep(.70-fy,.70+fy,T.y)); // calota de cima
+      float q=u/.66+abs(T.y-.33)/.20,f=fx/.66+fy/.20;c=mix(c,es,smoothstep(1.+f,1.-f,q));c=mix(c,cl,smoothstep(.27+f,.27-f,q));
+      float bl=abs(fract(T.x*48.)-.5)*2.;c=mix(c,mix(cl,es,smoothstep(.5-fx*3.,.5+fx*3.,bl)),smoothstep(.085+fy,.085-fy,T.y));}
+    else if(K<5.5){
+      c=md;float q=u/.86+abs(T.y-.42)/.40,f=fx/.86+fy/.40;c=mix(c,cl,smoothstep(1.+f,1.-f,q));c=mix(c,es,smoothstep(.42+f,.42-f,q));c=mix(c,cl,smoothstep(.15+f,.15-f,q));
+      float bl=abs(fract(T.x*40.)-.5)*2.;c=mix(c,mix(cl,es,smoothstep(.5-fx*2.5,.5+fx*2.5,bl)),smoothstep(.86-fy,.86+fy,T.y));}
+    else{ // vitrais acesos
+      float g=fract(T.x*56.),id=floor(T.x*56.),h=fract(sin(id*12.99+floor(T.y*3.)*7.23)*4375.5);
+      c=mix(vec3(.30,.36,.66),vec3(.86,.90,1.),h);float w=abs(g-.5)*2.;c=mix(c,vec3(.95,.96,1.),smoothstep(.74-fx*3.5,.74+fx*3.5,w));}
+    if(K<5.5){vec2 t=K<3.5?vec2(T.x*150.,T.y*26.):vec2(T.x*150.,T.y*15.);t.x+=.5*mod(floor(t.y),2.); // escamas
+      float n1=fract(sin(dot(floor(t),vec2(12.9,78.2)))*43758.5),k=1.-smoothstep(.25,.9,max(fwidth(t.x),fwidth(t.y)));c*=1.-k*.16*n1-k*.22*smoothstep(.36,.5,abs(fract(t.y)-.5));}
+  }
+  c*=K>5.5&&K<6.5?.92:.36+.24*s+.56*d;c*=mix(.62,1.,smoothstep(.0,1.1,L.y));
+  if(K<1.5&&uH<6.1)c+=vec3(.25,.28,.42)*smoothstep(.10,.0,uH-L.y);
   o=vec4(c,1.);}`);
     if(!o){cv.classList.add('parada');return;}const g=o.g,v=[];
     const quad=(a,b,c,d,n,k,t)=>{const p=[a,b,c,a,c,d],w=t||[[0,0],[1,0],[1,1],[0,1]],q=[w[0],w[1],w[2],w[0],w[2],w[3]];p.forEach((x,i)=>{const m=Array.isArray(n[0])?n[[0,1,2,0,2,3][i]]:n;v.push(...x,...m,k,...q[i]);});};
@@ -189,10 +200,12 @@ void main(){
       quad([a,Math.max(2.72,A-.09),2.14],[b,Math.max(2.72,B-.09),2.14],[b,B,2.14],[a,A,2.14],[0,0,1],1);quad([b,2.72,1.55],[a,2.72,1.55],[a,A,1.55],[b,B,1.55],[0,0,-1],0);}
     rev(0,2.0,[[.0,3.34],[.09,3.36],[.05,3.44],[.10,3.52],[0,3.62]],12,1);
     // tambor, cúpula e lanternim
-    const cz=-1.0;rev(0,cz,[[1.34,3.05],[1.34,3.46]],32,0);rev(0,cz,[[1.34,3.46],[1.44,3.48],[1.44,3.56],[1.28,3.58]],32,1);
-    const pf=[];for(let i=0;i<=18;i++){const t=i/18*1.36;pf.push([1.28*Math.pow(Math.cos(t),.86),3.58+1.22*Math.sin(t)]);}
-    rev(0,cz,pf,48,3);const ty=pf[18][1];
-    rev(0,cz,[[.40,ty-.03],[.40,ty+.05],[.27,ty+.06],[.25,ty+.34],[.34,ty+.36],[.34,ty+.41],[.24,ty+.52],[.10,ty+.62],[.035,ty+.70],[.02,ty+1.0],[0,ty+1.05]],20,1);
+    const cz=-1.0,arc=(r,y,h,n)=>{const q=[];for(let i=0;i<=n;i++){const t=i/n*1.5;q.push([r*Math.cos(t),y+h*Math.sin(t)]);}return q;};
+    rev(0,cz,[[1.36,3.05],[1.36,3.98]],64,5);
+    rev(0,cz,[[1.36,3.98],[1.41,3.99],[1.41,4.03],[1.35,4.03]],64,1);rev(0,cz,[[1.35,4.03],[1.35,4.29]],64,6);
+    rev(0,cz,[[1.35,4.29],[1.46,4.31],[1.46,4.36],[1.34,4.38]],64,1);
+    rev(0,cz,arc(1.36,4.37,.80,20),64,3);
+    rev(0,cz,[[.13,5.15],[.19,5.19],[.17,5.24],[.17,5.36],[.12,5.46],[.045,5.54],[.018,5.58],[.012,5.86],[0,5.88]],20,1);
     // chão
     quad([-7,0,7],[7,0,7],[7,0,-7],[-7,0,-7],[0,1,0],9);
     const F=new Float32Array(v),n=F.length/9;
@@ -205,8 +218,8 @@ void main(){
       const asp=this.size(cv,g),b=sec.getBoundingClientRect(),sc=Math.min(1,Math.max(0,-b.top/b.height));sx+=(mx-sx)*.04;
       const e=still?1:1-Math.pow(1-Math.min(1,t/4.2),2.4);
       g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);
-      g.uniformMatrix4fv(o.u('uM'),false,this.cam(asp,.42,Math.max(17.2,15.2/asp*1.12),.20+sc*.35,2.35));
-      g.uniform1f(o.u('uY'),still?.56:.56+Math.sin(t*.16)*.30+(1-e)*-.7+sx*.30);g.uniform1f(o.u('uH'),still?9:e*6.4);
+      g.uniformMatrix4fv(o.u('uM'),false,this.cam(asp,.42,Math.max(18.2,15.2/asp*1.16),.20+sc*.35,2.55));
+      g.uniform1f(o.u('uY'),still?.56:.56+Math.sin(t*.16)*.30+(1-e)*-.7+sx*.30);g.uniform1f(o.u('uH'),still?9:e*6.6);
       g.drawArrays(g.TRIANGLES,0,n);
     });
   }
