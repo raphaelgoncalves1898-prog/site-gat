@@ -123,24 +123,26 @@ layout(location=0) in vec3 a;layout(location=1) in vec3 nn;layout(location=2) in
 uniform mat4 uM;uniform float uY;out vec3 L,N,P;flat out float K;out vec2 T;
 void main(){L=a;K=q.x;T=q.yz;float c=cos(uY),s=sin(uY);
   P=vec3(a.x*c+a.z*s,a.y,-a.x*s+a.z*c);N=vec3(nn.x*c+nn.z*s,nn.y,-nn.x*s+nn.z*c);gl_Position=uM*vec4(P,1.);}`,`
-in vec3 L,N,P;flat in float K;in vec2 T;uniform float uH;out vec4 o;
+in vec3 L,N,P;flat in float K;in vec2 T;uniform float uH,uC;out vec4 o;
+vec3 pt(vec3 a,vec3 b){return mix(a,b,uC);}
 void main(){
   if(K>8.5){ // largo: ondas de pedra portuguesa
-    float r=length(L.xz*vec2(1.,.86)),al=smoothstep(5.6,2.6,r);float w=sin(L.x*4.2+1.25*sin(L.z*3.1));float f=fwidth(w);
+    float r=length(L.xz*vec2(1.,.86)),al=smoothstep(7.2,3.6,r);float w=sin(L.x*4.2+1.25*sin(L.z*3.1));float f=fwidth(w);
     vec3 c=mix(vec3(.118,.131,.215),vec3(.205,.225,.345),smoothstep(-f,f,w));
-    vec2 d=max(abs(L.xz-vec2(.35,-1.2))-vec2(2.4,2.9),0.);c*=1.-.5*exp(-dot(d,d)*3.)*smoothstep(0.,2.5,uH);o=vec4(c*al,al);return;}
+    vec2 d=max(abs(L.xz-vec2(.35,-.1))-vec2(3.1,4.6),0.);c*=1.-.5*exp(-dot(d,d)*3.)*smoothstep(0.,2.5,uH);o=vec4(c*al,al);return;}
   if(L.y>uH)discard;
   vec3 n=normalize(N);if(!gl_FrontFacing)n=-n;
   float d=max(dot(n,normalize(vec3(-.28,.60,.90))),0.),s=.5+.5*n.y;
-  vec3 c=vec3(.865,.885,.945);
+  vec3 c=pt(vec3(.455,.495,.715),vec3(.80,.43,.42));
   if(K>.5&&K<1.5)c=vec3(.975,.98,1.);
   if(K>1.5&&K<2.5)c=vec3(.18,.20,.335);
-  if(K>3.5&&K<4.5)c=vec3(.42,.455,.63);
+  if(K>3.5&&K<4.5)c=pt(vec3(.33,.36,.52),vec3(.47,.32,.30));
+  if(K>6.5&&K<7.5)c=pt(vec3(.215,.235,.37),vec3(.33,.23,.21));
   // cúpula: k 3 domo, 5 tambor, 6 vitrais (T.x = volta, T.y = altura). Claro = amarelo, médio = verde, escuro = azul
-  vec3 cl=vec3(.80,.83,.93),md=vec3(.40,.435,.64),es=vec3(.165,.185,.32);
+  vec3 cl=pt(vec3(.80,.83,.93),vec3(.93,.74,.24)),md=pt(vec3(.40,.435,.64),vec3(.17,.46,.24)),es=pt(vec3(.165,.185,.32),vec3(.34,.46,.80));
   if(K>2.5&&K<6.5&&abs(K-4.)>.5){
     float u=abs(fract(T.x*8.+.5)-.5)*2.,fx=fwidth(T.x)*16.,fy=fwidth(T.y);
-    vec3 az=vec3(.52,.57,.80);float bl=mod(floor(T.x*48.),3.);vec3 fb=bl<.5?cl:bl<1.5?az:es; // faixa de blocos
+    vec3 az=pt(vec3(.52,.57,.80),vec3(.66,.25,.20));float bl=mod(floor(T.x*48.),3.);vec3 fb=bl<.5?cl:bl<1.5?az:es; // faixa de blocos
     if(K<3.5){
       c=mix(cl,md,smoothstep(.70-fy,.70+fy,T.y)); // calota de cima
       float q=u/.66+abs(T.y-.35)/.20,f=fx/.66+fy/.20;c=mix(c,es,smoothstep(1.+f,1.-f,q));c=mix(c,cl,smoothstep(.17+f,.17-f,q));
@@ -162,7 +164,7 @@ void main(){
   if(K<1.5&&uH<6.3)c+=vec3(.25,.28,.42)*smoothstep(.10,.0,uH-L.y);
   o=vec4(c,1.);}`);
     if(!o){cv.classList.add('parada');return;}const g=o.g,v=[];
-    const quad=(a,b,c,d,n,k,t)=>{const p=[a,b,c,a,c,d],w=t||[[0,0],[1,0],[1,1],[0,1]],q=[w[0],w[1],w[2],w[0],w[2],w[3]];p.forEach((x,i)=>{const m=Array.isArray(n[0])?n[[0,1,2,0,2,3][i]]:n;v.push(...x,...m,k,...q[i]);});};
+    const quad=(a,b,c,d,n,k,t)=>{const p=[a,b,c,a,c,d],w=t||[[0,0],[1,0],[1,1],[0,1]],q=[w[0],w[1],w[2],w[0],w[2],w[3]];p.forEach((x,i)=>{const m=Array.isArray(n[0])?n[[0,1,2,0,2,3][i]]:n;v.push(x[0],x[1],x[2]+.85,...m,k,...q[i]);});};
     const box=(x0,x1,y0,y1,z0,z1,k)=>{
       quad([x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1],[0,0,1],k);quad([x1,y0,z0],[x0,y0,z0],[x0,y1,z0],[x1,y1,z0],[0,0,-1],k);
       quad([x1,y0,z1],[x1,y0,z0],[x1,y1,z0],[x1,y1,z1],[1,0,0],k);quad([x0,y0,z0],[x0,y0,z1],[x0,y1,z1],[x0,y1,z0],[-1,0,0],k);
@@ -178,53 +180,74 @@ void main(){
     const jan=(f,c,w,y0,h,l)=>{const P=(u,y,e)=>f===0?[c+u,y,w+e]:[w+f*e,y,c-f*u],n=f===0?[0,0,1]:[f,0,0],arco=(L,H,e,k)=>{const b=y0+H-L;quad(P(-L,y0,e),P(L,y0,e),P(L,b,e),P(-L,b,e),n,k);
         for(let i=0;i<10;i++){const A=i/10*Math.PI,B=(i+1)/10*Math.PI;quad(P(0,b,e),P(Math.cos(A)*L,b+Math.sin(A)*L,e),P(Math.cos(B)*L,b+Math.sin(B)*L,e),P(0,b,e),n,k);}};
       arco(l+.045,h+.045,.012,1);arco(l,h,.024,2);};
-    // embasamento e escadaria
-    box(-2.75,2.75,0,.26,-4.2,2.25,4);for(let i=0;i<5;i++)box(-1.35,1.35,0,.26-i*.052,2.25+i*.1,2.35+i*.1,1);
-    // terraços laterais
-    box(-2.45,2.45,.26,1.32,-2.6,.95,0);box(-2.52,2.52,1.32,1.40,-2.67,1.02,1);
-    [-1,1].forEach(s=>{for(let i=0;i<=14;i++){const z=-2.6+i*.253;box(s*2.44-.025,s*2.44+.025,1.40,1.56,z-.025,z+.025,1);}box(s*2.44-.045,s*2.44+.045,1.56,1.61,-2.66,1.0,1);
-      for(let i=0;i<7;i++)jan(s,-2.33+i*.5,s*2.45,.40,.74,.13);});
-    // corpo principal
-    box(-1.95,1.95,.26,2.42,-4,1.55,0);box(-2.02,2.02,1.36,1.43,-4.07,1.62,1);box(-2.08,2.08,2.42,2.54,-4.13,1.68,1);
-    [-1,1].forEach(s=>{for(let i=0;i<10;i++)jan(s,-3.62+i*.53,s*1.95,1.56,.70,.13);for(let i=0;i<=10;i++)box(Math.min(s*1.95,s*2.0),Math.max(s*1.95,s*2.0),1.43,2.42,-3.92+i*.53-.05,-3.92+i*.53+.05,1);
-      box(s*2.02-.04,s*2.02+.04,2.54,2.70,-4.07,1.62,1);});
-    box(-2.06,2.06,2.54,2.70,1.58,1.66,1);
-    [-1.62,1.62].forEach(x=>{jan(0,x,1.55,.42,.74,.13);jan(0,x,1.55,1.56,.70,.13);});
-    // caixa do palco e telhado
-    box(-1.62,1.62,2.54,3.02,-3.7,.75,0);box(-1.68,1.68,3.02,3.09,-3.76,.81,1);
-    quad([-1.62,3.09,.75],[1.62,3.09,.75],[1.2,3.34,.3],[-1.2,3.34,.3],[0,.87,.49],4);quad([1.62,3.09,.75],[1.62,3.09,-3.7],[1.2,3.34,-3.2],[1.2,3.34,.3],[.51,.86,0],4);
-    quad([-1.62,3.09,-3.7],[-1.62,3.09,.75],[-1.2,3.34,.3],[-1.2,3.34,-3.2],[-.51,.86,0],4);quad([1.62,3.09,-3.7],[-1.62,3.09,-3.7],[-1.2,3.34,-3.2],[1.2,3.34,-3.2],[0,.87,-.49],4);quad([-1.2,3.34,.3],[1.2,3.34,.3],[1.2,3.34,-3.2],[-1.2,3.34,-3.2],[0,1,0],4);
-    // pórtico
-    box(-1.22,1.22,.26,2.66,1.55,1.92,0);box(-1.28,1.28,1.34,1.45,1.55,2.22,1);box(-1.30,1.30,2.42,2.60,1.55,2.24,1);box(-1.22,1.22,2.60,2.72,1.55,2.14,0);
-    for(let i=0;i<5;i++){const x=-.92+i*.46;jan(0,x,1.92,.28,.88,.14);jan(0,x,1.92,1.50,.78,.13);}
-    for(let i=0;i<6;i++){const x=-1.15+i*.46;col(x,2.10,.26,1.34,.062);col(x,2.10,1.45,2.42,.055);}
-    // frontão curvo
-    const R=20,fy=x=>2.72+.62*Math.sqrt(Math.max(0,1-Math.pow(Math.abs(x)/1.22,2.2)));
-    for(let i=0;i<R;i++){const a=-1.22+2.44*i/R,b=-1.22+2.44*(i+1)/R,A=fy(a),B=fy(b),l=Math.hypot(b-a,B-A),n=[-(B-A)/l,(b-a)/l,0];
-      quad([a,2.72,2.06],[b,2.72,2.06],[b,B,2.06],[a,A,2.06],[0,0,1],0);quad([a,A,2.14],[b,B,2.14],[b,B,1.55],[a,A,1.55],n,1);
-      quad([a,Math.max(2.72,A-.09),2.14],[b,Math.max(2.72,B-.09),2.14],[b,B,2.14],[a,A,2.14],[0,0,1],1);quad([b,2.72,1.55],[a,2.72,1.55],[a,A,1.55],[b,B,1.55],[0,0,-1],0);}
-    rev(0,2.0,[[.0,3.34],[.09,3.36],[.05,3.44],[.10,3.52],[0,3.62]],12,1);
-    // tambor, cúpula e lanternim
-    const cz=-1.0,arc=(r,y,h,n)=>{const q=[];for(let i=0;i<=n;i++){const t=i/n*1.5;q.push([r*Math.cos(t),y+h*Math.sin(t)]);}return q;};
-    rev(0,cz,[[1.36,3.05],[1.36,4.14]],96,5);
-    rev(0,cz,[[1.36,4.14],[1.385,4.145],[1.385,4.175],[1.35,4.18]],96,1);rev(0,cz,[[1.35,4.18],[1.29,4.50]],96,6);
-    rev(0,cz,[[1.29,4.50],[1.345,4.505],[1.34,4.545],[1.25,4.555]],96,1);
-    rev(0,cz,arc(1.26,4.55,.80,20),96,3);
-    rev(0,cz,[[.13,5.33],[.18,5.37],[.16,5.42],[.16,5.52],[.115,5.61],[.045,5.69],[.018,5.73],[.012,6.0],[0,6.02]],20,1);
+    // óculo (vt 2π) e meia-lua (vt π)
+    const ocu=(f,c,w,y,l,vt)=>{const P=(u,q,e)=>f===0?[c+u,y+q,w+e]:[w+f*e,y+q,c-f*u],n=f===0?[0,0,1]:[f,0,0];[[l+.045,.012,1,vt<4?-.045:0],[l,.024,2,0]].forEach(([L,e,k,o])=>{
+      for(let i=0;i<16;i++){const A=i/16*vt,B=(i+1)/16*vt;quad(P(0,o,e),P(Math.cos(A)*L,Math.sin(A)*L+o*(vt<4?1:0),e),P(Math.cos(B)*L,Math.sin(B)*L+o*(vt<4?1:0),e),P(0,o,e),n,k);}
+      if(o)quad(P(-L,o,e),P(L,o,e),P(L,0,e),P(-L,0,e),n,k);});};
+    // balaustrada entre dois pontos
+    const bal=(x0,z0,x1,z1,y,h)=>{const D=Math.hypot(x1-x0,z1-z0),n=Math.max(2,Math.round(D/.115)),hx=x0===x1;for(let i=0;i<=n;i++){const x=x0+(x1-x0)*i/n,z=z0+(z1-z0)*i/n,g=i%8===0||i===n?.045:.02;box(x-g,x+g,y,y+h,z-g,z+g,1);}
+      const a=Math.min(x0,x1),b=Math.max(x0,x1),c=Math.min(z0,z1),d=Math.max(z0,z1);box(a-(hx?.04:.05),b+(hx?.04:.05),y+h,y+h+.045,c-(hx?.05:.04),d+(hx?.05:.04),1);};
+    // esplanada com balaustrada e escadaria
+    box(-3.05,3.05,0,.30,-5.55,3.75,4);
+    [-1,1].forEach(q=>{bal(q*2.98,-5.48,q*2.98,3.68,.30,.15);bal(q*1.0,3.68,q*2.98,3.68,.30,.15);});bal(-2.98,-5.48,2.98,-5.48,.30,.15);
+    for(let i=0;i<6;i++)box(-.95,.95,0,.30-i*.05,3.75+i*.09,3.84+i*.09,1);
+    // blocos da frente e do fundo
+    [[.35,1.9],[-5.0,-3.45]].forEach(([a,b])=>{
+      box(-2.15,2.15,.30,3.02,a,b,0);box(-2.19,2.19,1.24,1.31,a-.04,b+.04,1);box(-2.21,2.21,2.34,2.43,a-.06,b+.06,1);box(-2.27,2.27,2.98,3.12,a-.12,b+.12,1);
+      [-1,1].forEach(q=>{[a+.11,b-.11].forEach(z=>box(Math.min(q*2.15,q*2.19),Math.max(q*2.15,q*2.19),.30,3.0,z-.11,z+.11,1));
+        for(let i=0;i<3;i++){const z=(a+b)/2+(i-1)*.42;jan(q,z,q*2.15,.42,.66,.105);jan(q,z,q*2.15,1.42,.64,.105);ocu(q,z,q*2.15,2.21,.045,6.28319);ocu(q,z,q*2.15,2.58,.135,3.14159);}});});
+    // corpo central: pilastras, óculos e janelas
+    box(-2.10,2.10,.30,2.80,-3.45,.35,0);box(-2.17,2.17,2.24,2.32,-3.45,.35,1);box(-2.24,2.24,2.78,2.92,-3.45,.35,1);
+    [-1,1].forEach(q=>{for(let i=0;i<8;i++){const z=-3.37+i*.52;box(Math.min(q*2.10,q*2.145),Math.max(q*2.10,q*2.145),1.28,2.80,z-.045,z+.045,1);}
+      for(let i=0;i<7;i++){const z=-3.11+i*.52;jan(q,z,q*2.10,1.38,.50,.10);ocu(q,z,q*2.10,2.05,.052,6.28319);ocu(q,z,q*2.10,2.545,.088,6.28319);}
+      // terraço lateral sobre arcada
+      box(Math.min(q*2.1,q*2.5),Math.max(q*2.1,q*2.5),.30,1.20,-3.2,.1,0);box(Math.min(q*2.1,q*2.55),Math.max(q*2.1,q*2.55),1.20,1.27,-3.25,.15,1);
+      for(let i=0;i<6;i++)jan(q,-2.92+i*.55,q*2.5,.30,.66,.17);bal(q*2.5,-3.2,q*2.5,.1,1.27,.12);});
+    // telhado
+    quad([-2.1,2.92,.35],[2.1,2.92,.35],[1.0,3.24,-.1],[-1.0,3.24,-.1],[0,.8,.58],7);quad([2.1,2.92,.35],[2.1,2.92,-3.45],[1.0,3.24,-3.0],[1.0,3.24,-.1],[.28,.96,0],7);
+    quad([-2.1,2.92,-3.45],[-2.1,2.92,.35],[-1.0,3.24,-.1],[-1.0,3.24,-3.0],[-.28,.96,0],7);quad([2.1,2.92,-3.45],[-2.1,2.92,-3.45],[-1.0,3.24,-3.0],[1.0,3.24,-3.0],[0,.8,-.58],7);quad([-1.0,3.24,-.1],[1.0,3.24,-.1],[1.0,3.24,-3.0],[-1.0,3.24,-3.0],[0,1,0],7);
+    // fachada: um vão de cada lado do pórtico
+    [-1,1].forEach(q=>{const x=q*1.76;jan(0,x,1.9,.42,.66,.115);jan(0,x,1.9,1.42,.66,.115);ocu(0,x,1.9,2.22,.045,6.28319);ocu(0,x,1.9,2.58,.15,3.14159);box(q*2.06-.09,q*2.06+.09,.30,3.0,1.9,1.94,1);});
+    for(let i=0;i<5;i++){const x=(i-2)*.5;jan(0,x,1.9,1.34,.74,.13);jan(0,x,1.9,2.46,.36,.11);}
+    // pórtico: arcada, loggia alta, loggia baixa
+    const PX=1.40,Z0=1.9,Z1=2.95;
+    box(-PX,PX,.30,1.20,Z0,Z1,0);box(-PX-.06,PX+.06,1.20,1.29,Z0,Z1+.06,1);
+    for(let i=0;i<5;i++)jan(0,(i-2)*.52,Z1,.30,.72,.18);[-1,1].forEach(q=>{for(let i=0;i<2;i++)jan(q,Z0+.29+i*.48,q*PX,.30,.72,.17);bal(q*(PX-.03),Z0+.1,q*(PX-.03),Z1-.02,1.29,.11);});bal(-PX+.03,Z1-.02,PX-.03,Z1-.02,1.29,.11);
+    [-1.31,-1.15,-.60,-.44,.44,.60,1.15,1.31].forEach(x=>{col(x,Z1-.10,1.29,2.27,.05);col(x,Z1-.10,2.40,2.90,.042);});
+    [-1,1].forEach(q=>[Z0+.12,Z0+.55].forEach(z=>{col(q*1.31,z,1.29,2.27,.05);col(q*1.31,z,2.40,2.90,.042);}));
+    box(-PX-.04,PX+.04,2.27,2.40,Z0,Z1+.05,1);box(-PX-.05,PX+.05,2.90,3.02,Z0,Z1+.05,0);box(-PX-.11,PX+.11,3.02,3.12,Z0,Z1+.12,1);
+    // frontão em arco, com moldura e figuras
+    const R=30,W=PX+.10,AH=.86;
+    for(let i=0;i<R;i++){const A=Math.PI*(1-i/R),B=Math.PI*(1-(i+1)/R),a=W*Math.cos(A),b=W*Math.cos(B),ya=3.12+AH*Math.sin(A),yb=3.12+AH*Math.sin(B),k=.86,n0=[Math.cos(A)*.7,Math.sin(A),0],n1=[Math.cos(B)*.7,Math.sin(B),0],nm=[(n0[0]+n1[0])/2,(n0[1]+n1[1])/2,0],ia=a*k,ib=b*k,iya=3.12+AH*k*Math.sin(A),iyb=3.12+AH*k*Math.sin(B);
+      quad([a,ya,Z1+.12],[b,yb,Z1+.12],[b,yb,Z0-.25],[a,ya,Z0-.25],nm,1);quad([ia,iya,Z1+.12],[ib,iyb,Z1+.12],[b,yb,Z1+.12],[a,ya,Z1+.12],[0,0,1],1);
+      quad([ia,iya,Z1+.12],[ib,iyb,Z1+.12],[ib,iyb,Z1],[ia,iya,Z1],[-nm[0],-nm[1],0],1);
+      quad([ia,3.12,Z1],[ib,3.12,Z1],[ib,iyb,Z1],[ia,iya,Z1],[0,0,1],0);quad([b,3.12,Z0-.25],[a,3.12,Z0-.25],[a,ya,Z0-.25],[b,yb,Z0-.25],[0,0,-1],0);}
+    box(-.15,.15,3.30,3.62,Z1,Z1+.05,1);rev(0,Z1+.02,[[.06,3.62],[.12,3.66],[.05,3.74],[0,3.76]],10,1);
+    // relevo: duas figuras reclinadas ao lado do brasão, em baixo-relevo
+    [-1,1].forEach(q=>{const p=[[.20,.14],[.20,.40],[.30,.50],[.38,.47],[.42,.34],[.56,.26],[.70,.22],[.80,.13],[.95,.09],[1.0,.03],[.20,.03]].map(([x,y])=>[q*x,3.12+y,Z1+.03]);
+      for(let i=1;i<p.length-1;i++)q>0?quad(p[0],p[i+1],p[i],p[0],[0,0,1],1):quad(p[0],p[i],p[i+1],p[0],[0,0,1],1);});
+    // tambor, vitrais e domo
+    const cz=-1.55,arc=(r,y,h,n)=>{const q=[];for(let i=0;i<=n;i++){const t=i/n*1.5;q.push([r*Math.cos(t),y+h*Math.sin(t)]);}return q;};
+    const dm=(pf,sg,k)=>rev(0,cz,pf.map(([a,b])=>[a*.96,(b-3.05)*.96+2.94]),sg,k);
+    dm([[1.36,3.05],[1.36,4.14]],96,5);
+    dm([[1.36,4.14],[1.385,4.145],[1.385,4.175],[1.35,4.18]],96,1);dm([[1.35,4.18],[1.29,4.50]],96,6);
+    dm([[1.29,4.50],[1.345,4.505],[1.34,4.545],[1.25,4.555]],96,1);
+    dm(arc(1.26,4.55,.80,20),96,3);
+    dm([[.13,5.33],[.18,5.37],[.16,5.42],[.16,5.52],[.115,5.61],[.045,5.69],[.018,5.73],[.012,6.0],[0,6.02]],20,1);
     // chão
-    quad([-7,0,7],[7,0,7],[7,0,-7],[-7,0,-7],[0,1,0],9);
+    quad([-9,0,8.15],[9,0,8.15],[9,0,-9.85],[-9,0,-9.85],[0,1,0],9);
     const F=new Float32Array(v),n=F.length/9;
     g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,F,g.STATIC_DRAW);
     for(let i=0;i<3;i++){g.enableVertexAttribArray(i);g.vertexAttribPointer(i,3,g.FLOAT,false,36,i*12);}
     g.enable(g.BLEND);g.blendFunc(g.ONE,g.ONE_MINUS_SRC_ALPHA);
-    let mx=0,sx=0;const mv=e=>{if(e.pointerType==='touch')return;mx=e.clientX/innerWidth*2-1;};
+    const real=cv.dataset.cores==='reais'?1:0;let mx=0,sx=0;const mv=e=>{if(e.pointerType==='touch')return;mx=e.clientX/innerWidth*2-1;};
     sec.addEventListener('pointermove',mv);this.off.push(()=>sec.removeEventListener('pointermove',mv));
     this.loop(cv,(t,still)=>{
       const asp=this.size(cv,g),b=sec.getBoundingClientRect(),sc=Math.min(1,Math.max(0,-b.top/b.height));sx+=(mx-sx)*.04;
       const e=still?1:1-Math.pow(1-Math.min(1,t/4.2),2.4);
       g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);
-      g.uniformMatrix4fv(o.u('uM'),false,this.cam(asp,.42,Math.max(18.5,15.2/asp*1.18),.20+sc*.35,2.62));
-      g.uniform1f(o.u('uY'),still?.56:.56+Math.sin(t*.16)*.30+(1-e)*-.7+sx*.30);g.uniform1f(o.u('uH'),still?9:e*6.6);
+      g.uniformMatrix4fv(o.u('uM'),false,this.cam(asp,.42,Math.max(20.2,15.2/asp*1.42),.17+sc*.35,2.36));
+      g.uniform1f(o.u('uC'),real);g.uniform1f(o.u('uY'),still?.56:.56+Math.sin(t*.16)*.30+(1-e)*-.7+sx*.30);g.uniform1f(o.u('uH'),still?9:e*6.6);
       g.drawArrays(g.TRIANGLES,0,n);
     });
   }
