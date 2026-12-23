@@ -1,6 +1,6 @@
 ---
 title: "Fatiamento de Empresa e Simples Nacional: quando dividir o negócio vira crime tributário"
-excerpt: "Empresários que dividem artificialmente o negócio entre vários CNPJs para permanecer no Simples Nacional arriscam exclusão retroativa, cobrança integral de tributos, multa de 150% — e, em casos de dolo, representação criminal."
+excerpt: "Empresários que dividem artificialmente o negócio entre vários CNPJs para permanecer no Simples Nacional arriscam exclusão retroativa, cobrança integral de tributos, multa de 100%, que chega a 150% na reincidência — e, em casos de dolo, representação criminal."
 resumo: "Dividir o mesmo negócio entre vários CNPJs para permanecer no Simples Nacional pode levar à exclusão retroativa do regime, à cobrança dos tributos dos anos anteriores e a multa agravada por fraude. Ter mais de uma empresa na família não é irregular quando cada uma tem gestão, clientes e operação próprios. A exclusão e a cobrança podem ser contestadas na esfera administrativa e na Justiça."
 chamada: "A sua empresa foi excluída do Simples ou recebeu questionamento sobre grupo econômico?"
 whatsapp: "Gostaria de tratar de exclusão do Simples Nacional ou grupo econômico."
@@ -10,7 +10,7 @@ date: 2024-09-10
 
 Pagar menos imposto é um desejo legítimo de qualquer empresário. O problema começa quando, para isso, o negócio é artificialmente "quebrado" em vários CNPJs, todos controlados pela mesma pessoa ou pela mesma família — cada um abaixo do teto do Simples Nacional, mas todos, na prática, funcionando como uma única empresa.
 
-Essa prática é chamada de fatiamento de empresa, ou elisão ilícita pelo fracionamento de receita. É conhecida pelos auditores da Receita Federal, investigada com recursos sofisticados de cruzamento de dados e punida com dureza pelo Conselho Administrativo de Recursos Fiscais (CARF). O resultado: exclusão retroativa do Simples Nacional, cobrança integral de IRPJ, CSLL, PIS e COFINS dos anos anteriores, multa qualificada de 150% sobre o tributo devido — e, como se vê adiante, risco que vai além da esfera administrativa.
+Essa prática é chamada de fatiamento de empresa, ou elisão ilícita pelo fracionamento de receita. É conhecida pelos auditores da Receita Federal, investigada com recursos sofisticados de cruzamento de dados e punida com dureza pelo Conselho Administrativo de Recursos Fiscais (CARF). O resultado: exclusão retroativa do Simples Nacional, cobrança integral de IRPJ, CSLL, PIS e COFINS dos anos anteriores, multa qualificada de 100% sobre o tributo devido, ou de 150% em caso de reincidência — e, como se vê adiante, risco que vai além da esfera administrativa.
 
 ## O que é o fatiamento de empresa no Simples Nacional
 
@@ -34,12 +34,12 @@ Com a prova do grupo econômico constituída, a Receita Federal expediu um Ato D
 
 - **Solidez das provas** — não havia dúvida sobre quem controlava, de fato, todas as empresas. O CARF fixou que o que caracteriza o grupo econômico não é o parentesco, mas a unidade diretiva: uma só vontade, uma só gestão, disfarçada de vários CNPJs.
 - **Retroatividade da exclusão** — a Lei Complementar nº 123/2006 prevê expressamente que, quando a exclusão decorre de interpostas pessoas nos quadros societários (art. 29, IV), os efeitos retroagem ao início do período de infração.
-- **Multa qualificada de 150%** — o fatiamento artificial é enquadrado como fraude, não como erro ou interpretação divergente da lei. Havendo intenção dolosa de enganar o Fisco, a multa padrão de 75% dobra.
+- **Multa qualificada de 100%, ou de 150% na reincidência** — o fatiamento artificial é enquadrado como fraude, não como erro ou interpretação divergente da lei. Havendo intenção dolosa de enganar o Fisco, a multa padrão de 75% sobe para 100% e, se houver reincidência, para 150%.
 - **Rejeição da alegação de nulidade formal** — o ato declaratório referenciou expressamente a Representação Fiscal que lhe deu origem, com todos os fatos e documentos. O contribuinte conhecia cada elemento da acusação, tanto que apresentou defesa detalhada sobre o mérito.
 
 ## Além da esfera administrativa
 
-A multa qualificada de 150% não é apenas uma penalidade mais alta — ela é o reconhecimento formal de dolo. Nesses casos, a legislação (Lei nº 9.430/96, art. 83, em conjunto com os artigos 1º e 2º da Lei nº 8.137/90) exige que a Receita Federal encaminhe Representação Fiscal para Fins Penais ao Ministério Público, por indício de crime contra a ordem tributária. É esse o ponto em que o fatiamento deixa de ser só uma questão de reenquadramento fiscal e passa a ter potencial repercussão criminal para o sócio controlador.
+A multa qualificada não é apenas uma penalidade mais alta — ela é o reconhecimento formal de dolo. Nesses casos, a legislação (Lei nº 9.430/96, art. 83, em conjunto com os artigos 1º e 2º da Lei nº 8.137/90) exige que a Receita Federal encaminhe Representação Fiscal para Fins Penais ao Ministério Público, por indício de crime contra a ordem tributária. É esse o ponto em que o fatiamento deixa de ser só uma questão de reenquadramento fiscal e passa a ter potencial repercussão criminal para o sócio controlador.
 
 ## Quais sinais a Receita Federal monitora
 
@@ -78,7 +78,7 @@ A diferença entre essas estratégias e o fatiamento ilícito está na realidade
 
 ## Conclusão
 
-O resultado prático de um fatiamento identificado pela Receita Federal costuma ser pior do que nunca ter enquadrado o negócio de forma agressiva: tributos retroativos, multa de 150%, juros Selic e, a depender do caso, representação criminal — tudo isso anula anos de economia tributária que pareciam reais.
+O resultado prático de um fatiamento identificado pela Receita Federal costuma ser pior do que nunca ter enquadrado o negócio de forma agressiva: tributos retroativos, multa de 100% ou 150%, juros Selic e, a depender do caso, representação criminal — tudo isso anula anos de economia tributária que pareciam reais.
 
 *Acórdão de referência: CARF, Acórdão nº 1003-002.244 — 1ª Seção de Julgamento / 3ª Turma Extraordinária, Processo nº 15586.720439/2014-08, julgado em 09 de março de 2021.*
 
