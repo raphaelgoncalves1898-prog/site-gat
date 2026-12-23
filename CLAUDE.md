@@ -19,7 +19,7 @@ Site estático publicado no Netlify em https://gat.adv.br.
 
 - *Pro bono* sempre em itálico (`latim()` no `build.js` cuida das páginas geradas).
 - Área penal: só crimes tributários e econômicos, sem defesa criminal em geral.
-- `cena: teatro` no frontmatter institucional liga o Teatro Amazonas em 3D; sem WebGL2 aparece `teatro.webp`.
+- `cena: teatro` liga o Teatro Amazonas em 3D, nas cores reais do prédio (exceção à paleta azul, só nessa página); sem WebGL2 aparece `teatro.webp`.
 
 - Cores e fontes fixas, não mudar: azul `#252942`, `#191c30`, `#4a5285`; fundos `#ffffff`, `#f3f4f7`, `#d9dde7`; EB Garamond no texto e nos títulos, Public Sans em botões, menus e rótulos. Cantos retos.
 - O HTML comum das páginas geradas vive na função `shell` do `build.js`; `index.html`, `404.html` e `privacidade.html` repetem o mesmo cabeçalho.
